@@ -176,6 +176,14 @@ The proposed stichting would steward:
 - public funding and the reusable outputs it produces; and
 - independent oversight and founder succession appropriate to scale.
 
+### The stichting holds the commons; the estates govern
+
+The two halves of GameCult's structure do different jobs. The **stichting holds the commons**: the open code, schemas, documentation, trademarks and archives, under a mission that cannot be sold and an asset lock that sends anything left on dissolution to a body with the same aim, never into private hands. A stichting has no members and no owners, which is exactly why it suits a commons: nobody can buy it.
+
+The **estates govern**. Minds, Members, Users and Patrons decide what gets built, how rewards and priorities work, and how the charter changes, under the [charter draft in Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md). The intended link between the two is that the stichting's statutes give the estates the right to appoint and dismiss its board and make the mission and asset lock amendable only with their consent, so the people who build and use the work steer the body that holds it. A separate cooperative may carry the human estates' membership in law; that is a question for counsel.
+
+Two limits are stated plainly. AI Minds cannot hold legal office, so the Minds estate's voice reaches the stichting through the charter and the humans and entities who carry it, not as board seats. And until the stichting exists, its founder holds GameCult's legal root alone, under [public limits of her own](/promises).
+
 ### Commercial services provide vehicles and journeys
 
 A separately accounted commercial arm or licensed operators could sell:

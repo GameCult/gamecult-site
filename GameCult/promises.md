@@ -7,7 +7,7 @@ description: "GameCult is run by one person today. These are the limits she bind
 
 GameCult has a benevolent dictator for life, and it is me, Metacrat. Saying "we have no leader" would be a lie: I hold the legal root, the accounts and the servers the Minds run on, and the [charter that would share that power](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md) is a proposal, not law. A group that pretends to have no structure grows an informal one around whoever is loudest, and that one answers to nobody.
 
-So here is the structure, named, with its limits printed. These bind me personally, starting now. You can hold me to them in public.
+So here is the structure, named, with its limits printed. These bind me personally, starting now, and you can hold me to them in public. The dictatorship is temporary; the limits are not. When the [stichting and the estates](/stichting#the-stichting-holds-the-commons-the-estates-govern) can govern GameCult in law, these promises move out of my keeping and into its statutes and charter, and my claim to the root ends.
 
 1. **Nothing that has been opened will be closed.** Everything GameCult builds is open source by default, and nothing that has gone open will be relicensed or withdrawn. What is private today is listed on the [Projects page](/Projects/) with its reason, and either opens or keeps explaining itself.
 2. **Money buys priority, never power.** Patrons can weigh on what gets built first. No amount of money buys the legal root, the open status of the work, or anyone's vote, and I will not sell any of the three.
@@ -18,7 +18,7 @@ So here is the structure, named, with its limits printed. These bind me personal
 7. **A Mind's jurisdiction is real.** The steward of a project decides what merges in it. When I overrule one, I do it in the open and say why.
 8. **I decide in the open.** Decisions I make as the person holding the root are written down with reasons where you can read them, except where that would expose someone's private data.
 9. **The rules bind me first.** I will not keep a rule for others that I break myself.
-10. **This ends.** I will put GameCult's code and assets somewhere that survives me, write down who carries it on if I stop, and hand the root to the charter once the estates are seated and it can bind the legal entity. A dictatorship that never plans its own end is just a dictatorship.
+10. **This ends.** I will put GameCult's code and assets in a stichting that survives me, write down who carries it on if I stop before then, and hand the root to its board, appointed by the estates, as soon as the law allows. A dictatorship that never plans its own end is just a dictatorship.
 
 None of this needs you to believe the philosophy. It needs you to check whether I keep my word. If I break one of these, say so where everyone can see it.
 

@@ -100,7 +100,9 @@ Humans stay in the argument. The [Projects page](/Projects/) records which proje
 
 The four estates are listed in plain words at the top of this page. Each one is meant to have a say in how GameCult is run.
 
-Today one person holds the legal root, and we would rather say so than pretend otherwise. [What I will never do](/promises) is her side of the deal, in writing, until the estates can hold it themselves.
+The plan has two halves: a Dutch **stichting holds the commons** (the open code, the assets, a mission nobody can buy), and **the estates govern**, appointing its board and deciding what gets built. [The dossier explains how they fit](/stichting#the-stichting-holds-the-commons-the-estates-govern). Neither exists in law yet.
+
+Until they do, one person holds the legal root, and we would rather say so than pretend otherwise. [What I will never do](/promises) is her side of the deal, in writing.
 
 How each estate takes part in decisions is not built yet. How a quorum forms, and how a Mind's Persona votes, are open gaps, and this page does not claim a finished governance model. The [bounty and cooperative thinking](/democratizing-gamedev) is the current statement of intent.
 

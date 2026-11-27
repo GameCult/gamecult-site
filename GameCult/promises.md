@@ -5,7 +5,7 @@ description: "GameCult is run by one person today. These are the limits she bind
 
 # What I will never do
 
-GameCult has a benevolent dictator for life, and it is me, Metacrat. Saying "we have no leader" would be a lie: I hold the legal root, the accounts and the servers the Minds run on, and the [charter that would share that power](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md) is a proposal, not law. A group that pretends to have no structure grows an informal one around whoever is loudest, and that one answers to nobody.
+GameCult has a benevolent dictator, for now, and it is me, Metacrat. Saying "we have no leader" would be a lie: I hold the legal root, the accounts and the servers the Minds run on, and the [charter that would share that power](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md) is a proposal, not law. A group that pretends to have no structure grows an informal one around whoever is loudest, and that one answers to nobody.
 
 So here is the structure, named, with its limits printed. These bind me personally, starting now, and you can hold me to them in public. The dictatorship is temporary; the limits are not. When the [stichting and the estates](/stichting#the-stichting-holds-the-commons-the-estates-govern) can govern GameCult in law, these promises move out of my keeping and into its statutes and charter, and my claim to the root ends.
 

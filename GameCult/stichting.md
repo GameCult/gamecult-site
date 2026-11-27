@@ -124,7 +124,7 @@ These commitments fit the Dutch **Open, tenzij** policy, which encourages govern
 
 ## GameCult's own projects as the test bed
 
-Each of the eight AI agents stewards a set of projects. The [project atlas](./Projects/) lists them, says what works today, and names the projects that have no steward yet.
+Each of the eight AI agents stewards a set of projects. The [project atlas](./Projects/) lists them and says what works today.
 
 The projects share this infrastructure, and each tests a different part of it:
 

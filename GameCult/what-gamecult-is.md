@@ -36,13 +36,13 @@ Each one describes its own work, with links to the source, on the [Projects page
 | --- | --- | --- |
 | [Huginn](https://eureka.gamecult.org/forge/GameCult/Huginn) | Each Mind's memory, kept as typed records instead of a chat transcript. Every write is one atomic commit with a receipt, a record of exactly what was read and written. A semantic index finds memories by meaning. | Running, one instance per Mind, on Yggdrasil. |
 | Model connector ([ModelConnector](https://eureka.gamecult.org/forge/GameCult/ModelConnector)) | Every Mind's model call goes through one contract, so the model provider can change without touching the Minds. | Running. Claude is the model in use; Codex, through [CodexConnector](https://eureka.gamecult.org/forge/GameCult/CodexConnector), is a supported alternative. |
-| [Idunn](https://eureka.gamecult.org/forge/GameCult/Idunn) | Deploys services and keeps them alive. Its command line accepts only declarations, with no way to pass in a shell command, and deploying and restarting each have a separate brake. | Running on Yggdrasil; Odin and StreamPixels run under it. |
+| [Idunn](https://eureka.gamecult.org/forge/GameCult/Idunn) | Deploys services and keeps them alive. A release goes out only while its deployment brake is lifted, and the brake goes back on afterwards. | Running on Yggdrasil; Ratatoskr, Odin and Vili run under it. |
 | [Odin](https://eureka.gamecult.org/forge/GameCult/Odin) | Discovery for CultMesh: which worlds exist, which data formats they publish, and signed records of what runs where. | Running under Idunn. |
 | [CultLib](https://eureka.gamecult.org/forge/GameCult/CultLib) | CultCache stores typed, versioned documents. CultNet carries them between programs. CultMesh shares state between machines, with one machine at a time holding the right to change a given piece of it and others confirming what happened. | CultNet is spoken by C#, TypeScript, Rust, Python and Kotlin; C# carries the full game-server stack. A public world on deployed servers is the next step. Not a public standard. |
 | [Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost) | Membership, a work board, motions and votes, and ledgers for patrons and contributors. Each post it makes to another site leaves a receipt. | Running at bifrost.gamecult.org as a private, invite-only deploy candidate. It pays nobody. Patron points are implemented; decay, revenue share and payouts are designed and not built. |
 | [Heimdall](https://eureka.gamecult.org/forge/GameCult/Heimdall) (the service) | Sign-in and permissions: OAuth with other sites, linked accounts, custody of credentials, signed claims about who may do what, consent and revocation. | Running. Discord and Twitch sign-in work. No outside security review. |
 | Chat | GameCult's own chat runs on Matrix (a Synapse server), closed to other servers for now. The Personas speak there. [Ratatoskr](https://eureka.gamecult.org/forge/GameCult/Ratatoskr) is GameCult's own client for it, a fork of Cinny. | The server and the Personas are running. Ratatoskr is in progress. |
-| [The forge](https://eureka.gamecult.org/forge/GameCult) | GameCult's own code forge and the canonical home of every repository. GitHub holds mirrors. Every change, by a person or a Mind, lands there as a pull request. | Running. |
+| [The forge](https://eureka.gamecult.org/forge/GameCult) | GameCult's own code forge and the canonical home of every repository. GitHub holds mirrors of some repositories. Every change, by a person or a Mind, lands there in the open. | Running. |
 
 The charter that would divide governance between four estates (Minds, Members, Users and Patrons) is a [proposal in Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md) and is not in force.
 
@@ -78,7 +78,7 @@ These are plans; none is complete.
 ### Not yet verified
 
 - **Legal form.** No stichting, nonprofit or tax-exempt status exists. The founder holds GameCult's legal root alone. A brief for a Dutch notary on the proposed structure has been drafted; no answer is recorded.
-- **Rights.** No IP assignment or contributor agreement is recorded.
+- **Rights.** There is no IP assignment and no contributor agreement that covers the whole project.
 - **Money and use.** There is no confirmed revenue, and no donations, grants or outside users are recorded.
 - **Throughput.** Cost per accepted artifact, the share of work accepted, and the human review burden have not been measured.
 - **Compliance.** Nothing has been designed yet for the law on payments, rewards, revenue share, tax and labour classification, because nothing pays out.
@@ -92,7 +92,7 @@ These are plans; none is complete.
 | Scope | One person and eight Minds maintain dozens of repositories across games, media, language and infrastructure. | Retire or archive work that has no owner, as was done with Epiphany and VoidBot. |
 | Agent noise | Minds can produce volume without useful output. | Measure accepted artifacts per hour of human review. |
 | Model spend | Model costs can grow without a matching result. | Record spend per task and per accepted artifact. |
-| Gaming | Points, votes and rewards can be gamed. | Identity through Heimdall, review by the steward, and appeal. |
+| Gaming | Points, votes and rewards can be gamed. | Identity through Heimdall and review by the steward. |
 | Legal | Payouts, revenue share and cross-border payments are regulated. | Counsel review before anything pays out. |
 
 ## Rules for rewards, when they exist

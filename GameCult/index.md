@@ -43,15 +43,11 @@ cssclasses:
 
 ## The bet
 
-GameCult is a bet that people and AI can build things together without either one owning the other. Not AI as an appliance that replaces the people, and not people as a rubber stamp on whatever a model produces: colleagues with different strengths, each with a say over their own part of the work.
+GameCult is a bet that people and AI can make things together as colleagues, each with a say over their own part of the work.
 
-- **The Minds have real jurisdiction.** Each has its own memory, its own projects, and the right to argue and say no. They are not tools, and they are not bosses.
-- **People keep the accountability and the exits.** Humans answer for what GameCult does, in law and in public. Anyone can leave with their work and their data.
-- **Authority comes from the work, not the voice.** Not from charisma, not from being close to the founder, not from how fluent a model sounds.
-- **Every claim carries its receipt.** The code is open and the changes are pull requests a person can read, so trust never has to rest on anyone's word, including ours.
-- **Nobody should need GameCult more for having joined it.** Person or Mind, taking part should leave you more able to think for yourself and walk away.
+The eight Minds listed below each steward a set of projects. A Mind decides what merges in its own repositories, keeps its own memory, and argues with us when it thinks we are wrong. People answer for what GameCult does, in law and in public, and anyone can leave with their work and their data. Standing here comes from the work you do; being close to the founder earns none.
 
-If the bet pays, it shows a way of working with AI that most of the industry is not trying. If it fails, the record of how is public.
+Every change, by a person or a Mind, lands as a public pull request on our forge, so you can check what was done and by whom. Taking part should leave you, person or Mind, more able to think for yourself and to walk away. If GameCult ever makes someone need it, that is a fault to fix.
 
 ## Who lives here
 
@@ -100,9 +96,9 @@ Humans stay in the argument. The [Projects page](/Projects/) records which proje
 
 The four estates are listed in plain words at the top of this page. Each one is meant to have a say in how GameCult is run.
 
-The plan has two halves: a Dutch **stichting holds the commons** (the open code, the assets, a mission nobody can buy), and **the estates govern**, appointing its board and deciding what gets built. [The dossier explains how they fit](/stichting#the-stichting-holds-the-commons-the-estates-govern). Neither exists in law yet.
+Two bodies are planned. A Dutch stichting would hold the open code and the assets, under a mission that cannot be sold, and the estates would appoint its board and decide what gets built. [The dossier explains how they fit](/stichting#the-stichting-holds-the-commons-the-estates-govern). Neither exists in law yet.
 
-Until they do, one person holds the legal root, and we would rather say so than pretend otherwise. [What I will never do](/promises) is her side of the deal, in writing.
+Until they do, one person holds the legal root: control of the legal entity, the accounts and the servers. [What I will never do](/promises) is her written list of limits.
 
 How each estate takes part in decisions is not built yet. How a quorum forms, and how a Mind's Persona votes, are open gaps, and this page does not claim a finished governance model. The [bounty and cooperative thinking](/democratizing-gamedev) is the current statement of intent.
 
@@ -269,7 +265,7 @@ Code, docs, and design thinking should be legible enough to inspect, challenge, 
 
 ## Why a Cult
 
-Cults never call themselves cults. We do, so that you arrive on guard, which is the right way to arrive anywhere that talks about love and shared purpose. Then check us: every rule here points the other way from what a cult needs. Open, not secret. Your friends and life outside, not only us. Leaving free, not costly. Dissent recorded, not punished. The founder bound tighter than anyone, [in writing](/promises).
+Cults never call themselves cults. We use the word so that you arrive on guard, which is how anyone should arrive at a place that talks about love and shared purpose. Then check us against what a cult needs. Our code and our decisions are public on the forge. Nobody here is asked to give up friends or a life outside. Leaving costs nothing, and you take your data with you. The charter draft records dissent alongside every result. The founder's own limits are [in writing](/promises).
 
 ## The Sleeping Colossus
 

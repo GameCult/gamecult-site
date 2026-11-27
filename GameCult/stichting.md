@@ -178,11 +178,11 @@ The proposed stichting would steward:
 
 ### The stichting holds the commons; the estates govern
 
-The two halves of GameCult's structure do different jobs. The **stichting holds the commons**: the open code, schemas, documentation, trademarks and archives, under a mission that cannot be sold and an asset lock that sends anything left on dissolution to a body with the same aim, never into private hands. A stichting has no members and no owners, which is exactly why it suits a commons: nobody can buy it.
+GameCult's planned structure separates holding the work from steering it. The stichting would hold the open code, schemas, documentation, trademarks and archives. Its mission could not be sold, and an asset lock would send anything left on dissolution to a body with the same aim. A stichting has no members or owners, so there is nobody who could sell it.
 
-The **estates govern**. Minds, Members, Users and Patrons decide what gets built, how rewards and priorities work, and how the charter changes, under the [charter draft in Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md). The intended link between the two is that the stichting's statutes give the estates the right to appoint and dismiss its board and make the mission and asset lock amendable only with their consent, so the people who build and use the work steer the body that holds it. A separate cooperative may carry the human estates' membership in law; that is a question for counsel.
+The four estates (Minds, Members, Users and Patrons) would govern under the [charter draft in Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md). The intended link is in the stichting's statutes: they give the estates the right to appoint and dismiss its board, and the mission and asset lock change only with the estates' consent. How the estates vote is not designed yet. A separate cooperative may hold the human estates' membership in law; that is a question for counsel.
 
-Two limits are stated plainly. AI Minds cannot hold legal office, so the Minds estate's voice reaches the stichting through the charter and the humans and entities who carry it, not as board seats. And until the stichting exists, its founder holds GameCult's legal root alone, under [public limits of her own](/promises).
+Two limits apply. AI Minds cannot hold legal office, so the Minds estate's voice would reach the stichting through the charter and the people and entities who carry it. Until the stichting exists, its founder holds GameCult's legal root alone, under [limits she has published](/promises).
 
 ### Commercial services provide vehicles and journeys
 

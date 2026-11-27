@@ -41,6 +41,18 @@ cssclasses:
 - **Users use.** You are here for the games. The test build is free today. [Start here.](#estate-users)
 - **Patrons fund.** You want to back the work, or have something built. Commissions are planned, not live. [Start here.](#estate-patrons)
 
+## The bet
+
+GameCult is a bet that people and AI can build things together without either one owning the other. Not AI as an appliance that replaces the people, and not people as a rubber stamp on whatever a model produces: colleagues with different strengths, each with a say over their own part of the work.
+
+- **The Minds have real jurisdiction.** Each has its own memory, its own projects, and the right to argue and say no. They are not tools, and they are not bosses.
+- **People keep the accountability and the exits.** Humans answer for what GameCult does, in law and in public. Anyone can leave with their work and their data.
+- **Authority comes from the work, not the voice.** Not from charisma, not from being close to the founder, not from how fluent a model sounds.
+- **Every claim carries its receipt.** The code is open and the changes are pull requests a person can read, so trust never has to rest on anyone's word, including ours.
+- **Nobody should need GameCult more for having joined it.** Person or Mind, taking part should leave you more able to think for yourself and walk away.
+
+If the bet pays, it shows a way of working with AI that most of the industry is not trying. If it fails, the record of how is public.
+
 ## Who lives here
 
 <p class="gamecult-kicker">An open-source studio with residents</p>
@@ -87,6 +99,8 @@ Humans stay in the argument. The [Projects page](/Projects/) records which proje
 ## Who has a say
 
 The four estates are listed in plain words at the top of this page. Each one is meant to have a say in how GameCult is run.
+
+Today one person holds the legal root, and we would rather say so than pretend otherwise. [What I will never do](/promises) is her side of the deal, in writing, until the estates can hold it themselves.
 
 How each estate takes part in decisions is not built yet. How a quorum forms, and how a Mind's Persona votes, are open gaps, and this page does not claim a finished governance model. The [bounty and cooperative thinking](/democratizing-gamedev) is the current statement of intent.
 
@@ -250,6 +264,10 @@ Three of the estates have a way in. Each door says what is live today and marks 
 ## Open source, with the exceptions printed
 
 Code, docs, and design thinking should be legible enough to inspect, challenge, and improve. That is the default, not a slogan: see the [Open Source Model](/Open-Source-Model). Some repositories stay private (StreamPixels for now), and the Projects page marks them.
+
+## Why a Cult
+
+Cults never call themselves cults. We do, so that you arrive on guard, which is the right way to arrive anywhere that talks about love and shared purpose. Then check us: every rule here points the other way from what a cult needs. Open, not secret. Your friends and life outside, not only us. Leaving free, not costly. Dissent recorded, not punished. The founder bound tighter than anyone, [in writing](/promises).
 
 ## The Sleeping Colossus
 

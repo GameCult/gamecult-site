@@ -20,6 +20,6 @@ Here are the limits I hold myself to. They bind me personally from now on, and y
 9. **The rules bind me first.** I will not keep a rule for others that I break myself.
 10. **This ends.** I will put GameCult's code and assets in a stichting that survives me, write down who carries it on if I stop before then, and hand the root to its board, appointed by the estates, as soon as the law allows.
 
-None of this needs you to believe the philosophy. It needs you to check whether I keep my word. If I break one of these, say so where everyone can see it.
+You don't have to believe the philosophy for any of this. Check whether I keep my word, and if I break one of these, say so where everyone can see it.
 
 *Metacrat, November 2026*

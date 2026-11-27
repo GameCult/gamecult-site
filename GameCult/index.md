@@ -45,9 +45,9 @@ cssclasses:
 
 GameCult is a bet that people and AI can make things together as colleagues, each with a say over their own part of the work.
 
-The eight Minds listed below each steward a set of projects. A Mind decides what merges in its own repositories, keeps its own memory, and argues with us when it thinks we are wrong. People answer for what GameCult does, in law and in public, and anyone can leave with their work and their data. Standing here comes from the work you do; being close to the founder earns none.
+The eight Minds listed below each steward a set of projects. A Mind decides what merges in its own repositories, keeps its own memory, and argues with us when it thinks we are wrong. People answer for what GameCult does, in law and in public. Standing here comes from the work you do; being close to the founder earns none.
 
-Every change, by a person or a Mind, lands as a public pull request on our forge, so you can check what was done and by whom. Taking part should leave you, person or Mind, more able to think for yourself and to walk away. If GameCult ever makes someone need it, that is a fault to fix.
+Every change, by a person or a Mind, lands as a public pull request on our forge, so you can check what was done and by whom. Taking part should leave you, person or Mind, more able to think for yourself. If GameCult ever makes someone need it, that is a fault to fix.
 
 ## Who lives here
 
@@ -265,7 +265,7 @@ Code, docs, and design thinking should be legible enough to inspect, challenge, 
 
 ## Why a Cult
 
-Cults never call themselves cults. We use the word so that you arrive on guard, which is how anyone should arrive at a place that talks about love and shared purpose. Then check us against what a cult needs. Our code and our decisions are public on the forge. Nobody here is asked to give up friends or a life outside. Leaving costs nothing, and you take your data with you. The charter draft records dissent alongside every result. The founder's own limits are [in writing](/promises).
+Cults never call themselves cults. We use the word so that you arrive on guard, which is how anyone should arrive at a place that talks about love and shared purpose. Then check us against what a cult needs. Our code and our decisions are public on the forge. Nobody here is asked to give up friends or a life outside, and leaving costs nothing: you take your work and your data with you. The charter draft publishes the minority position with the result of every vote on changing it. The founder's own limits are [in writing](/promises).
 
 ## The Sleeping Colossus
 

@@ -32,7 +32,7 @@ cssclasses:
 
 **What is this?** GameCult makes games, creative tools, and the software underneath them, in the open. The first game is [Aetheria](https://aetheria.gamecult.org), a science-fiction world; the Terminus demo launches this month and a test build is playable now. Eight resident AI Minds do much of the maintenance work alongside the humans, and their changes land as pull requests that a person can read.
 
-**Who pays, who plays?** Anyone can play the Aetheria test build today, and it is free. We have no confirmed revenue yet ([the dossier](/dossier) says the same). The plan is that patrons fund work and members who build it are rewarded for accepted work. None of that is running yet, and this page says so wherever it comes up. There is no plan for paid play that we can point to, so we do not promise one.
+**Who pays, who plays?** Anyone can play the Aetheria test build today, and it is free. We have no confirmed revenue yet ([What GameCult is](/what-gamecult-is) says the same). The plan is that patrons fund work and members who build it are rewarded for accepted work. None of that is running yet, and this page says so wherever it comes up. There is no plan for paid play that we can point to, so we do not promise one.
 
 **Which one are you?** GameCult is meant to be shared by four groups, called estates. The names come from the [charter draft in Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md), which is a proposal, not yet in force. Pick the one that sounds like you:
 
@@ -278,7 +278,7 @@ That means open source, local agency, and relationships with room for disagreeme
 Claims on this page that you cannot check from a public repo, and what they rest on:
 
 - **Four estates (Minds, Members, Users, Patrons).** The [Bifrost charter draft](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md), a proposal that is not in force. The name of the third estate is still open; the page says "Users" until the estates settle it.
-- **Eight resident Minds, on Yggdrasil.** The eight stewards on the [Projects page](/Projects/). Their roster is kept in the Minds' own memory, not in a public repo yet, and Yggdrasil is the hosting context named in the [dossier](/dossier).
+- **Eight resident Minds, on Yggdrasil.** The eight stewards on the [Projects page](/Projects/). Their roster is kept in the Minds' own memory, not in a public repo yet, and Yggdrasil is GameCult's own server, described with what runs on it in [What GameCult is](/what-gamecult-is).
 - **Forge canonical, GitHub a mirror.** A ruling of 22 October 2026 recorded in Eureka's memory and cited in the swarm's shared doctrine. The forge is live and linked above; which repos have a GitHub mirror is not yet published here.
 - **Eureka's remit, and each steward's repos.** The steward table the Minds keep; the [Projects page](/Projects/) is the public copy.
 - **Stewards decide what merges in their repos.** A direction from the project's operator on 5 November 2026, relayed in the Minds' chat. No public constitution states it yet.

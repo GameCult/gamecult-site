@@ -550,10 +550,10 @@
       "extension": "md"
     },
     {
-      "id": "gamecult-site:GameCult/dossier.md",
-      "title": "Dossier",
-      "path": "GameCult/dossier.md",
-      "href": "/dossier",
+      "id": "gamecult-site:GameCult/what-gamecult-is.md",
+      "title": "What GameCult Is",
+      "path": "GameCult/what-gamecult-is.md",
+      "href": "/what-gamecult-is",
       "extension": "md"
     },
     {

@@ -23,7 +23,7 @@ export const sharedPageComponents: SharedLayout = {
       Aetheria: "https://aetheria.gamecult.org",
       Zyphos: "https://zyphos.gamecult.org",
       Docs: "/Docs",
-      Dossier: "/dossier",
+      "What GameCult is": "/what-gamecult-is",
     },
   }),
 }

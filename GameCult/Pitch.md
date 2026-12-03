@@ -5,36 +5,26 @@ cssclasses:
   - gamecult-pitch-route
 ---
 
-<div
-  class="sai-player gamecult-compound-vn gamecult-pitch-vn"
-  data-ink-format="visual-novel"
-  data-ink-title="GameCult Compound Portfolio Pitch"
-  data-ink-story="/static/interactive/gamecult-compound/gamecult-compound-tour.ink.json"
-  data-ink-start-path="pitch_intro"
-  data-visual-manifest="/static/interactive/gamecult-compound/gamecult-compound.visual-manifest.json"
-  data-eve-gui="/static/interactive/gamecult-compound/gamecult-compound.eve-gui.json"
-></div>
-
 <section class="gamecult-vn-source" aria-label="GameCult public wiki doors and portfolio pitch cards">
-  <div id="gamecult-vn-studio" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-studio" class="gamecult-vn-source-card">
     <h2>GameCult</h2>
     <p>GameCult ships games and creative tools while building an AI-native federation of project minds with bounded local authority, shared typed infrastructure, public Personas, and inspectable receipts. The products create value; building them generates the evidence.</p>
     <p><a href="/Open-Source-Model">Open Source Model</a> | <a href="/Contributing">Contributing</a></p>
   </div>
 
-  <div id="gamecult-vn-projects" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-projects" class="gamecult-vn-source-card">
     <h2>Project Atlas</h2>
     <p>The Persona-first atlas shows which project mind owns each part of the repo swarm, how CultLib and Thing connect their Bodies, and which jurisdictions still need a public face.</p>
     <p><a href="/Projects/">Visit the project atlas</a> | <a href="/Docs/Architecture-and-Evidence">Inspect the architecture and evidence</a></p>
   </div>
 
-  <div id="gamecult-vn-docs" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-docs" class="gamecult-vn-source-card">
     <h2>Docs</h2>
     <p>The docs hold the operating side of the site: publishing workflow, site architecture, and Bifrost as the work/governance layer.</p>
     <p><a href="/Docs/">Open docs</a></p>
   </div>
 
-  <div id="gamecult-vn-epiphany" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-epiphany" class="gamecult-vn-source-card">
     <h2>Epiphany</h2>
     <p>Each project Epiphany is the bounded mind responsible for its Body: it keeps governed state, routes organ work, makes the final local operational decision, and publishes inspectable receipts.</p>
     <p>Humans remain legally accountable and contribute purpose, evidence, dissent, consent, and judgment without becoming a mandatory technical or product approval queue.</p>
@@ -42,61 +32,61 @@ cssclasses:
     <p><a href="/Projects/Epiphany">Project page</a></p>
   </div>
 
-  <div id="gamecult-vn-bifrost" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-bifrost" class="gamecult-vn-source-card">
     <h2>Bifrost</h2>
     <p>Bifrost turns work, patronage, claims, reviews, and rewards into inspectable records.</p>
     <p><a href="/Docs/Bifrost">Bifrost docs</a></p>
   </div>
 
-  <div id="gamecult-vn-voidbot" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-voidbot" class="gamecult-vn-source-card">
     <h2>VoidBot</h2>
     <p>VoidBot made project memory askable, then retired on 22 Oct 2026. Its duties went to Huginn, Idunn, Bifrost and Eureka's body; the ones that have not landed yet are not currently provided.</p>
     <p><a href="/Projects/VoidBot">Where the work went</a></p>
   </div>
 
-  <div id="gamecult-vn-cultlib" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-cultlib" class="gamecult-vn-source-card">
     <h2>CultLib</h2>
     <p>CultLib is the shared record shelf: typed documents first, protocol names second, no convenient blob crowned as truth.</p>
     <p><a href="/Projects/CultLib">Project page</a></p>
   </div>
 
-  <div id="gamecult-vn-heimdall" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-heimdall" class="gamecult-vn-source-card">
     <h2>Heimdall</h2>
     <p>The identity and capability authority: OAuth, linked identities, grants, consent, revocation, and signed claims.</p>
     <p><a href="/Projects/Heimdall">Project page</a></p>
   </div>
 
-  <div id="gamecult-vn-proof" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-proof" class="gamecult-vn-source-card">
     <h2>Public Proof</h2>
     <p>The proof is longitudinal: real work across GameCult products, including questions, human decisions, artifacts, commits, review burden, cost, failures, and recovery. A victory reel would be easier. It would also prove less.</p>
     <p><a href="/Blog/the-last-few-months/">The Last Few Months</a> | <a href="/Graph">Site graph</a></p>
   </div>
 
-  <div id="gamecult-vn-roadmap" class="gamecult-vn-source-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-roadmap" class="gamecult-vn-source-card">
     <h2>Roadmap Shape</h2>
     <p>Supervised GameCult dogfood, attributable Bifrost work, then supervised co-development pilots on one repository and one repeatable workflow. The project fleet, public rooms, durable social governance, and complete attribution remain gated. Larger claims wait for the receipts.</p>
     <p><a href="/Docs/Bifrost">Current Bifrost rollout</a></p>
   </div>
 
-  <div id="gamecult-vn-moonshot" class="gamecult-vn-source-card gamecult-vn-graphic-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-moonshot" class="gamecult-vn-source-card gamecult-vn-graphic-card">
     <h2>Moonshot Trajectory</h2>
     <img src="/static/interactive/portfolio-pitch/figures/moonshot-trajectory.svg" alt="GameCult moonshot trajectory graphic" />
     <p>Bifrost, Thing, CultMesh, and Sai form the launch path into the cooperative surface web.</p>
   </div>
 
-  <div id="gamecult-vn-surface-stack" class="gamecult-vn-source-card gamecult-vn-graphic-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-surface-stack" class="gamecult-vn-source-card gamecult-vn-graphic-card">
     <h2>Thing Surface Web Stack</h2>
     <img src="/static/interactive/portfolio-pitch/figures/surface-web-stack.svg" alt="Thing surface web stack graphic" />
     <p>Thing streams Thing Script semantics across web, desktop, mobile, game UI, and creator overlays.</p>
   </div>
 
-  <div id="gamecult-vn-patronage-furnace" class="gamecult-vn-source-card gamecult-vn-graphic-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-patronage-furnace" class="gamecult-vn-source-card gamecult-vn-graphic-card">
     <h2>Patronage Furnace</h2>
     <img src="/static/interactive/portfolio-pitch/figures/patronage-furnace.svg" alt="Bifrost patronage furnace graphic" />
     <p>Game spend, patronage, and verified work enter Bifrost; log-power voting and governance come out.</p>
   </div>
 
-  <div id="gamecult-vn-value-orbit" class="gamecult-vn-source-card gamecult-vn-graphic-card" data-sai-dom-source="true">
+  <div id="gamecult-vn-value-orbit" class="gamecult-vn-source-card gamecult-vn-graphic-card">
     <h2>Value Orbit Map</h2>
     <img src="/static/interactive/portfolio-pitch/figures/value-orbit-map.svg" alt="GameCult portfolio value orbit map" />
     <p>The portfolio becomes dangerous when projects orbit one shared governance, state, and interface substrate.</p>

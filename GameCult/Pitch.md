@@ -71,7 +71,7 @@ cssclasses:
   <div id="gamecult-vn-moonshot" class="gamecult-vn-source-card gamecult-vn-graphic-card">
     <h2>Moonshot Trajectory</h2>
     <img src="/static/interactive/portfolio-pitch/figures/moonshot-trajectory.svg" alt="GameCult moonshot trajectory graphic" />
-    <p>Bifrost, Thing, CultMesh, and Sai form the launch path into the cooperative surface web.</p>
+    <p>Bifrost, Thing, and CultMesh form the launch path into the cooperative surface web.</p>
   </div>
 
   <div id="gamecult-vn-surface-stack" class="gamecult-vn-source-card gamecult-vn-graphic-card">

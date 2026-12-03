@@ -48,31 +48,6 @@ description: "A full-screen visual novel tour through GameCult's public wiki, pr
     <p>Live Bifrost work frontiers, Epiphany evidence maps, Thing operational surfaces, Ghostlight consequence graphs, and direct graph rooms for every repo in the swarm.</p>
   </div>
 
-  <div id="gamecult-vn-sai-embed" class="gamecult-vn-source-card">
-    <h2>Sai</h2>
-    <p>Sai renders Ink stories inside public pages. It lets a Persona guide stand beside real Quartz documents, so onboarding can be narrative without becoming a parallel wiki.</p>
-  </div>
-
-  <div id="gamecult-vn-sai-formats" class="gamecult-vn-source-card">
-    <h2>Three Masks</h2>
-    <p>Transcript, visual novel, and cinematic deck are different reader postures over one story substrate. The homepage uses VN because it can point at the machine while speaking.</p>
-  </div>
-
-  <div id="gamecult-vn-sai-dom-cards" class="gamecult-vn-source-card">
-    <h2>DOM Cards</h2>
-    <p>The `# dom:` tag clones canonical page cards into the stage. Quartz remains the source of truth; Ink controls pacing; Sai controls rendering.</p>
-  </div>
-
-  <div id="gamecult-vn-sai-quartz" class="gamecult-vn-source-card">
-    <h2>Quartz Swap</h2>
-    <p>Sai auto-initializes `.sai-player`, survives client-side navigation, and keeps plain links visible. A guided tour must never become a locked door.</p>
-  </div>
-
-  <div id="gamecult-vn-sai-links" class="gamecult-vn-source-card">
-    <h2>Honest Exits</h2>
-    <p>The VN is a spatial navigation layer, not a curtain. Every room keeps a route back to the public wiki, project page, repo, or receipt surface.</p>
-  </div>
-
   <div id="gamecult-vn-eve-surface-pipeline" class="gamecult-vn-source-card">
     <h2>Thing Pipeline</h2>
     <p>Provider-owned state becomes a Thing Script semantic tree; Thing projects it into local renderers; user action becomes command intent; the provider accepts or refuses and publishes updated truth.</p>
@@ -86,7 +61,7 @@ description: "A full-screen visual novel tour through GameCult's public wiki, pr
 
   <div id="gamecult-vn-eve-backends" class="gamecult-vn-source-card">
     <h2>Many Bodies</h2>
-    <p>Web DOM, desktop controls, mobile panels, Unity UI, stream overlays, and Sai rooms can render the same semantic surface without each becoming its own little kingdom.</p>
+    <p>Web DOM, desktop controls, mobile panels, Unity UI, and stream overlays can render the same semantic surface without each becoming its own little kingdom.</p>
   </div>
 
   <div id="gamecult-vn-eve-commands" class="gamecult-vn-source-card">
@@ -283,7 +258,7 @@ description: "A full-screen visual novel tour through GameCult's public wiki, pr
   <div id="gamecult-vn-moonshot" class="gamecult-vn-source-card gamecult-vn-graphic-card">
     <h2>Moonshot Trajectory</h2>
     <img src="/static/interactive/portfolio-pitch/figures/moonshot-trajectory.svg" alt="GameCult moonshot trajectory graphic" />
-    <p>Bifrost, Thing, CultMesh, and Sai form the launch path from worker-owned production into the cooperative surface web.</p>
+    <p>Bifrost, Thing, and CultMesh form the launch path from worker-owned production into the cooperative surface web.</p>
   </div>
 
   <div id="gamecult-vn-surface-stack" class="gamecult-vn-source-card gamecult-vn-graphic-card">
@@ -304,7 +279,7 @@ description: "A full-screen visual novel tour through GameCult's public wiki, pr
     <p>The portfolio becomes dangerous when projects orbit one shared governance, state, and interface substrate.</p>
   </div>
 
-  <div id="gamecult-vn-repo-doc-tree" class="gamecult-vn-source-card gamecult-vn-doc-tree-card">
+  <div id="gamecult-vn-repo-doc-tree" class="gamecult-vn-source-card">
     <h2>Repository Swarm Documentation</h2>
     <p>Repository directories and source documentation live in the project atlas and on the forge.</p>
     <p><a href="/Projects/">Visit the project atlas</a> | <a href="https://eureka.gamecult.org/forge/GameCult">Browse repositories on the forge</a></p>

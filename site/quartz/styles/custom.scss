@@ -974,9 +974,7 @@ body[data-slug="Thing"] {
   color: var(--dark);
 }
 
-a,
-.folder-container > div > a,
-.folder-container > div > button span {
+a {
   color: var(--secondary);
 }
 
@@ -987,10 +985,7 @@ a.internal:where(:not(.gamecult-repo-link, .gamecult-action)) {
   line-height: inherit;
 }
 
-a:hover,
-.folder-container > div > a:hover,
-.folder-icon:hover,
-.explorer-content ul li > a.active {
+a:hover {
   color: var(--tertiary);
 }
 
@@ -1337,48 +1332,6 @@ a:hover,
   background: #050a11;
 }
 
-@keyframes aetheriaInkTextIn {
-  from {
-    opacity: 0;
-    transform: translateY(18px) scale(0.985);
-    filter: blur(10px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    filter: blur(0);
-  }
-}
-
-@keyframes aetheriaInkTextOut {
-  from {
-    opacity: 1;
-    transform: translateY(0);
-    filter: blur(0);
-  }
-
-  to {
-    opacity: 0;
-    transform: translateY(-8px);
-    filter: blur(8px);
-  }
-}
-
-@keyframes aetheriaInkSpeakerIn {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-    filter: blur(8px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-    filter: blur(0);
-  }
-}
-
 @media all and not ($desktop) {
   .gamecult-home-hero {
     grid-template-columns: minmax(0, 1fr);
@@ -1577,69 +1530,6 @@ article.integrated-dossier-page {
   margin-top: 0.6rem;
 }
 
-
-.swarm-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.8rem 1.8rem;
-  margin: 1.25rem 0 2rem;
-  color: var(--gray);
-  font-size: 0.875rem;
-  line-height: 1.6;
-}
-
-.swarm-legend strong { color: var(--dark); margin-right: 0.35rem; }
-
-.swarm-directory {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2.5rem;
-  margin-block: 1.5rem 3rem;
-  align-items: start;
-}
-
-.swarm-domain-card {
-  min-width: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--gamecult-rule);
-}
-
-.swarm-domain-card > header {
-  display: grid;
-  grid-template-columns: 4.5rem minmax(0, 1fr);
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1.2rem;
-}
-
-.swarm-domain-card > header img,
-.swarm-avatar-fallback {
-  box-sizing: border-box;
-  width: 4.5rem;
-  height: 4.5rem;
-  margin: 0;
-  object-fit: cover;
-  border: 1px solid rgba(255, 138, 42, 0.35);
-  border-radius: 0.65rem;
-  background: rgba(255, 138, 42, 0.08);
-}
-
-.swarm-avatar-fallback {
-  display: grid;
-  place-items: center;
-  color: var(--secondary);
-  font-family: var(--titleFont);
-  font-size: 1.8rem;
-}
-
-.swarm-domain-card h3 {
-  margin: 0.3rem 0 0.65rem;
-  font-family: var(--titleFont);
-  font-size: 1.5rem;
-  font-weight: 300;
-  line-height: 1.2;
-}
-
 .swarm-kicker {
   margin: 0;
   color: var(--gray);
@@ -1649,67 +1539,19 @@ article.integrated-dossier-page {
   text-transform: uppercase;
 }
 
-.swarm-badge {
-  display: inline-block;
-  padding: 0.35rem 0.65rem;
-  border: 1px solid rgba(148, 163, 184, 0.3);
-  border-radius: 0.4rem;
-  color: var(--darkgray);
-  font-size: 0.75rem;
-  line-height: 1.3;
-}
-
-.swarm-badge.face { color: var(--secondary); }
-.swarm-badge.forming { border-style: dashed; }
-
-.swarm-domain-card > p,
-.swarm-persona p {
-  margin: 0 0 1.2rem;
-  color: var(--gamecult-studio-copy);
-  font-size: 1rem;
-  line-height: 1.68;
-}
-
-.swarm-domain-card ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.swarm-domain-card li {
-  margin: 0.8rem 0;
-  font-size: 0.95rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.swarm-domain-card li em {
-  display: block;
-  color: var(--gray);
-  font-size: 0.875rem;
-  font-style: normal;
-}
-
-.swarm-persona { margin-top: 1.2rem; }
-.swarm-persona summary,
 .swarm-notes summary {
   padding-block: 0.65rem;
   color: var(--darkgray);
   cursor: pointer;
   font-size: 0.95rem;
 }
-.swarm-persona p { margin-top: 0.75rem; }
+
 .swarm-notes { margin-top: 2rem; }
 
 .gamecult-action:focus-visible,
-.swarm-persona summary:focus-visible,
 .swarm-notes summary:focus-visible {
   outline: 2px solid var(--secondary);
   outline-offset: 4px;
-}
-
-@media (max-width: 800px) {
-  .swarm-directory { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Projects: one section per steward Mind, portrait beside its pitch. */

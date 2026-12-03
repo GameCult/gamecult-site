@@ -1,8 +1,7 @@
 import { Element, ElementContent, Root } from "hast"
 import { toString } from "hast-util-to-string"
 import { QuartzPluginData } from "../plugins/vfile"
-import { FullSlug, simplifySlug, splitAnchor, stripSlashes } from "../util/path"
-import { clone } from "../util/clone"
+import { FullSlug } from "../util/path"
 
 export type GameCultPageContext = {
   headerTagline?: string
@@ -69,47 +68,12 @@ export function normalizeGameCultSlug(slug: string) {
   return slug.replace(/\/index$/, "")
 }
 
-export function resolveGameCultReferenceSlug(currentSlug: FullSlug, value: string) {
-  const normalized = value.trim().replace(/\.md$/i, "")
-  if (normalized.length === 0) {
-    return undefined
-  }
-
-  const sourceDir = stripSlashes(simplifySlug(currentSlug), true)
-  const url = new URL(normalized, `https://base.com/${sourceDir}`)
-  let [targetPath] = splitAnchor(decodeURIComponent(url.pathname))
-  if (targetPath.endsWith("/")) {
-    targetPath += "index"
-  }
-
-  const full = stripSlashes(targetPath, true)
-  return (full.length > 0 ? full : "index") as FullSlug
-}
-
 function fileBySlug(allFiles: QuartzPluginData[]) {
   return new Map(
     allFiles
       .filter((file) => typeof file.slug === "string")
       .map((file) => [file.slug as FullSlug, file]),
   )
-}
-
-export function resolveGameCultSourceFile(
-  currentFile: QuartzPluginData,
-  allFiles: QuartzPluginData[],
-) {
-  const currentSlug = currentFile.slug as FullSlug | undefined
-  const rawValue = currentFile.frontmatter?.contentSource
-  if (!currentSlug || typeof rawValue !== "string") {
-    return undefined
-  }
-
-  const resolvedSlug = resolveGameCultReferenceSlug(currentSlug, rawValue)
-  if (!resolvedSlug) {
-    return undefined
-  }
-
-  return fileBySlug(allFiles).get(resolvedSlug)
 }
 
 function isOverviewSlug(slug: string) {
@@ -205,7 +169,7 @@ export function findSectionNote(currentSlug: FullSlug, allFiles: QuartzPluginDat
   for (const candidate of overviewCandidates(currentSlug, includeCurrent)) {
     const match = filesBySlug.get(candidate)
     if (match?.htmlAst) {
-      return resolveGameCultSourceFile(match, allFiles) ?? match
+      return match
     }
   }
 
@@ -221,20 +185,8 @@ export function buildGameCultPageContext(
     return {}
   }
 
-  const sourceFile = resolveGameCultSourceFile(currentFile, allFiles)
-  const sourceRoot =
-    sourceFile?.htmlAst && sourceFile.slug !== currentFile.slug
-      ? (clone(sourceFile.htmlAst) as Root)
-      : currentRoot
-  const currentTaglineText = stripTopTagline(sourceRoot)
-  if (sourceRoot !== currentRoot) {
-    stripTopTagline(currentRoot)
-  }
-
-  stripTopHeading(sourceRoot)
-  if (sourceRoot !== currentRoot) {
-    stripTopHeading(currentRoot)
-  }
+  const currentTaglineText = stripTopTagline(currentRoot)
+  stripTopHeading(currentRoot)
 
   const sectionNote = findSectionNote(currentFile.slug, allFiles)
 

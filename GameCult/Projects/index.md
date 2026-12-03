@@ -125,6 +125,7 @@ cssclasses:
       <li><a href="https://eureka.gamecult.org/forge/GameCult/Mimir">Mimir</a> <em>Makes a room computable: many cameras and microphones lined up on one timeline and sent to OBS, with each mic's timing and response measured by coded chirps.</em></li>
       <li>StreamPixels <em>Viewers claim and dress characters on the web; Twitch and YouTube events become scenes a 3D overlay renders on the streamer's PC. Private, and not ready for a public preview.</em></li>
       <li><a href="https://eureka.gamecult.org/forge/GameCult/moonlight-ios">moonlight-ios</a> <em>Game streaming on iOS 14, with an Xbox controller over Bluetooth LE, rumble included, which iOS 14 never exposes to apps. A personal build.</em></li>
+      <li><a href="/Projects/repixelizer">Repixelizer</a> <em>Python pixel-art reconstruction tooling that infers the underlying pixel grid, exposes lattice errors, resamples source pixels, and optionally snaps alpha or palette. An active experiment; source: <a href="https://eureka.gamecult.org/forge/GameCult/repixelizer">repixelizer</a>.</em></li>
     </ul>
     <p class="gamecult-evidence-note">Nothing from the art pipeline is public yet.</p>
   </div>
@@ -161,7 +162,7 @@ cssclasses:
 
 ## Not under a steward yet
 
-[Epiphany](https://eureka.gamecult.org/forge/GameCult/Epiphany), [Gjallar](https://eureka.gamecult.org/forge/GameCult/Gjallar), [Loki](https://eureka.gamecult.org/forge/GameCult/Loki), [Hermodr](https://eureka.gamecult.org/forge/GameCult/Hermodr), [Sai](https://eureka.gamecult.org/forge/GameCult/Sai), [Repixelizer](/Projects/repixelizer) and [pombabranca-site](https://eureka.gamecult.org/forge/GameCult/pombabranca-site) are maintained but have no admitted steward. Inventing one would be worse than saying so.
+[Epiphany](https://eureka.gamecult.org/forge/GameCult/Epiphany), [Gjallar](https://eureka.gamecult.org/forge/GameCult/Gjallar), [Loki](https://eureka.gamecult.org/forge/GameCult/Loki), [Hermodr](https://eureka.gamecult.org/forge/GameCult/Hermodr) and [pombabranca-site](https://eureka.gamecult.org/forge/GameCult/pombabranca-site) are maintained but have no admitted steward. Inventing one would be worse than saying so.
 
 ## Archaeology
 
@@ -173,7 +174,6 @@ Older experiments, retired services, and their successors.
 | [Blueberrichu](https://eureka.gamecult.org/forge/GameCult/Blueberrichu) | 2021 private VTuber avatar project | None claimed |
 | [CultPong](https://eureka.gamecult.org/forge/GameCult/CultPong) | Dormant 2020 arcade prototype | None claimed |
 | [GCLP](https://github.com/GameCult/GCLP) | Original labor-platform seed | [Bifrost](https://eureka.gamecult.org/forge/GameCult/Bifrost) |
-| [gamecult-grav](https://eureka.gamecult.org/forge/GameCult/gamecult-grav) | Retired Grav site and salvage quarry | [gamecult-site](https://eureka.gamecult.org/forge/GameCult/gamecult-site) |
 | [geometry-script](https://github.com/GameCult/geometry-script) | Upstream Blender dependency fork | Not a GameCult organ |
 | EpiphanyAquarium (removed) | Original React/Tauri aquarium body | [Aquarium](https://eureka.gamecult.org/forge/GameCult/Aquarium) + [Fensalir](https://eureka.gamecult.org/forge/GameCult/Fensalir) |
 | EpiphanyAquarium-Bevy (removed) | Frozen Rust/Bevy renderer prototype | [Fensalir](https://eureka.gamecult.org/forge/GameCult/Fensalir) |

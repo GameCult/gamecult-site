@@ -35,6 +35,13 @@ const socialMetadataOverrides: Record<string, SiteSocialMetadata> = {
       alt: "Aetheria Starbridge panorama.",
     },
   },
+  "Projects/CultPong": {
+    image: {
+      kind: "static",
+      path: "social/cultpong-cover.png",
+      alt: "CultPong cover art.",
+    },
+  },
 }
 
 const sectionMetadata: Record<SectionKey, SiteSocialMetadata> = {
@@ -95,17 +102,5 @@ function sectionForSlug(slug: string): SectionKey {
 export function resolveSiteSocialMetadata(fileData: QuartzPluginData): SiteSocialMetadata {
   const slug = socialMetadataSlug(fileData)
   const baseMetadata = sectionMetadata[sectionForSlug(slug)]
-
-  if (slug === "Projects/CultPong") {
-    return {
-      ...baseMetadata,
-      image: {
-        kind: "static",
-        path: "social/cultpong-cover.png",
-        alt: "CultPong cover art.",
-      },
-    }
-  }
-
   return mergeHierarchicalSocialMetadata(baseMetadata, slug, socialMetadataOverrides)
 }

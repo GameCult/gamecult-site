@@ -13,9 +13,9 @@ cssclasses:
   <p>Institutional dossier for Dutch public-sector, research, digital-commons, cultural, and inclusive-employment partners.</p>
   <dl>
     <div><dt>Proposition</dt><dd>Open semantic infrastructure for durable, inspectable digital institutions</dd></div>
-    <div><dt>Institutional form</dt><dd>Proposed Dutch stichting with a protected public-interest mission</dd></div>
-    <div><dt>Sustainability</dt><dd>Public funding, contributions, managed SaaS, integration, training, and consulting</dd></div>
-    <div><dt>Prepared</dt><dd>5 August 2026</dd></div>
+    <div><dt>Institutional form</dt><dd>Proposed Dutch stichting met onderneming (mission-locked, starting with a one-person founding board expanding via coöptatie)</dd></div>
+    <div><dt>Sustainability</dt><dd>Public funding, contributions, open-source games &amp; digital works, managed SaaS, integration, training, and consulting</dd></div>
+    <div><dt>Updated</dt><dd>16 December 2026 (initial draft 5 August 2026)</dd></div>
   </dl>
 </section>
 
@@ -31,33 +31,35 @@ Publieke en maatschappelijke organisaties leggen steeds meer geheugen, werkproce
 
 GameCult ontwikkelt open digitale bouwstenen voor getypeerde gegevens, duurzaam institutioneel geheugen, expliciete bevoegdheden en herbruikbare interfaces. Het doel is dat een organisatie van model, leverancier of gebruikersinterface kan wisselen zonder haar geheugen en verantwoordingsstructuur kwijt te raken.
 
-GameCult wil hiervoor in Nederland een **stichting** oprichten. De stichting beheert de open broncode, standaarden, documentatie, governance en continuïteit van het gemeenschappelijke fundament. Een afzonderlijke commerciële uitvoerder kan managed hosting, SaaS, integratie, migratie, training, support en consultancy leveren. Zo blijft de infrastructuur beschikbaar voor hergebruik, terwijl professioneel beheer en werkgelegenheid duurzaam kunnen worden gefinancierd.
+GameCult wil hiervoor in Nederland een **stichting met onderneming** oprichten met statutaire doelbinding en een uitkeringsverbod (art. 2:285 lid 3 BW, vergelijkbaar met het Blender Foundation-model). De stichting beheert de open broncode, standaarden, documentatie, governance en continuïteit van het gemeenschappelijke fundament, en kan daarnaast ondersteunende inkomsten opbouwen (via subsidies, eigen spellen en digitale werken, of dienstverlening) die uitsluitend aan het statutaire doel ten goede komen. De oprichter kiest bewust voor een **eenpersoonsbestuur** bij de start — met een wettelijk verplichte WBTR belet- en ontstentenisregeling (waarnemer voor noodgevallen, zonder stemrecht tijdens actief bestuur) — en statutaire uitbreiding door **coöptatie** zodra vertrouwde, missiegebonden bestuurders zich in de praktijk hebben bewezen, in plaats van juridische zeggenschap te vroeg over te dragen aan onbewezen bestuurszetels. Een afzonderlijke commerciële uitvoerder kan op termijn naast de stichting managed hosting, integratie, training en consultancy leveren op zakelijke voorwaarden.
 
 ### Wat er al is en wat nog moet worden bewezen
 
-De technische onderdelen bestaan en worden gebruikt in games, verhaalsystemen, realtime media, community-agents en creatieve gereedschappen. Die toepassingen testen dezelfde infrastructuur onder verschillende belastingen. De onderdelen vormen nog geen bewezen publieke standaard. Een pilot moet daarom concreet aantonen dat gegevens overdraagbaar zijn, bevoegdheden inspecteerbaar blijven, een leverancier of model vervangbaar is en een onafhankelijke partij het systeem kan bouwen en beheren.
+De technische onderdelen bestaan en draaien onder echte belasting in open-source spellen (waaronder *Rust to Dust* en *Aetheria*), verhaalsystemen, realtime media, community-agents en creatieve gereedschappen. In december 2026 stapten alle acht actieve AI-werkruimten ("Minds") van GameCult binnen één dag over van de ene AI-leverancier (Anthropic/Claude) naar een andere (Google/Gemini) zonder verlies van besluithistorie, open dossiers of werksnelheid, omdat **Huginn** (het getypeerde geheugensysteem) het werkgeheugen buiten beide leveranciers vasthield. Dat toont aan dat leveranciersonafhankelijk geheugen in onze eigen werkplaats werkt, terwijl de onderdelen nog geen bewezen publieke standaard vormen. Een externe pilot moet concreet aantonen dat gegevens overdraagbaar zijn, bevoegdheden inspecteerbaar blijven en een onafhankelijke partij het systeem kan bouwen en beheren.
 
-### Werkgelegenheid
+### Menselijke creativiteit, neuro-inclusie en wederkerigheid
 
-GameCult wil tegelijk een **neuro-inclusieve werkplaats** opbouwen voor technisch en creatief werk. Taken, context, besluiten en verwachtingen worden schriftelijk en expliciet gemaakt. Het werkmodel ondersteunt asynchrone communicatie, voorspelbare afspraken, flexibele werkritmes en waar mogelijk keuze in locatie, communicatievorm en sociaal-zintuiglijke belasting. Selectie kan gebruikmaken van portfolio's en betaalde werkproeven in plaats van onnodige sociale performance. Ondersteuning en aanpassingen worden met de werknemer afgesproken, niet uit een diagnose afgeleid.
+Routineus programmeer- en kenniswerk staat onder sterke druk door AI, terwijl opleidingen en de arbeidsmarkt veel trager meebewegen. GameCult onderzoekt een mensgerichte opzet: een missiegebonden stichting met een open, controleerbare kern van AI-agenten die het repetitieve uitvoerende werk draagt, terwijl mensen inbrengen wat machines niet kunnen voelen of beoordelen — het menselijke oor voor geluid, het menselijke oog voor beeld, spelontwerp, playtesting, smaak, richting en zorg. De stichting richt zich op duurzame wederkerigheid naar rato van betrokkenheid, met prioriteit voor makers die al een eigen visie of vak meebrengen maar commerciële ruimte missen.
 
-Dit is een ontwerpdoel, nog geen bewezen arbeidsmarktresultaat. Een gemeentelijke of regionale pilot kan daarom zowel de technische resultaten als de kwaliteit van het werk toetsen: duurzame inzetbaarheid, ervaren werkbaarheid, behoud, ontwikkeling en toegang tot betaald vakwerk.
+Dat sluit direct aan op een **neuro-inclusieve werkpraktijk**: taken, context, besluiten en verwachtingen worden schriftelijk en expliciet vastgelegd, met asynchrone communicatie, voorspelbare afspraken, flexibele werkritmes en selectie op basis van portfolio's en betaalde werkproeven in plaats van ongeschreven sociale codes of sollicitatietheater. Ondersteuning en aanpassingen worden met de deelnemer afgesproken, zonder ze uit een diagnose af te leiden. Dit blijft een ontwerpdoel, nog geen bewezen arbeidsmarktresultaat; een gemeentelijke of regionale pilot kan zowel de technische resultaten als duurzame inzetbaarheid, ervaren werkbaarheid en toegang tot betaald vakwerk toetsen.
 
 ### Gevraagde vervolgstap
 
 GameCult zoekt geen brede bestuurlijke toezegging. Een passende eerste stap is één van de volgende: een verkennend gesprek, advies over stichtingsgovernance, een onafhankelijke technische evaluator, een publieke eigenaar voor een afgebakende pilot, of begeleiding naar een passende financierings- of inkooproute.
 
+*De volledige Engelse toelichting volgt hieronder.*
+
 ## Executive brief
 
-Public institutions increasingly depend on digital systems whose memory, rules, and interfaces are controlled by vendors and scattered across incompatible applications. AI can deepen this dependency when institutional knowledge is left inside transient model sessions or proprietary platforms.
+Public institutions increasingly depend on digital systems whose memory, rules, and interfaces are controlled by vendors and scattered across incompatible applications. AI deepens this dependency whenever institutional knowledge stays trapped inside transient model sessions or proprietary platforms.
 
-GameCult is developing another approach: persistent typed state, explicit authority, inspectable governance, and semantic interfaces that can be projected into many applications. Models, front ends, and suppliers can change while the institution's memory and obligations remain legible.
+GameCult is developing another approach: persistent typed state, explicit permissions, inspectable governance, and semantic interfaces that render across multiple clients. Models, front ends, and suppliers can change while the institution's memory and obligations remain traceable.
 
-The current GameCult project swarm is a demanding working laboratory for that proposition. GameCult now intends to establish a Dutch stichting to steward the reusable infrastructure and protect public access. Commercial services would provide hosting, integration, operational guarantees, and specialist support around the commons.
+GameCult's own software portfolio serves as an active working laboratory for that proposition. In December 2026, all eight persistent AI agent workspaces ("Minds") switched end-to-end from Anthropic's Claude to Google's Gemini in a single day without losing institutional memory, past decisions, or working pace, because Huginn held their typed state outside either vendor. GameCult now intends to establish a Dutch **stichting met onderneming** to steward the reusable infrastructure and protect public access, while games, digital works, and future commercial services help sustain the commons.
 
 The institutional proposition is:
 
-> **Help turn an unusually demanding open working laboratory into governable, reusable digital public infrastructure.**
+> **Turn an active open-source working laboratory into governable, reusable digital public infrastructure.**
 
 This is aligned with Dutch policy language around **digitale gemeenschapsgoederen**, public values, interoperability, reuse, supplier independence, and digital autonomy. The Dutch government describes digital commons as open software, hardware, data, educational material, and standards with shared governance and maintenance, forming infrastructure not solely controlled by market parties. [Digitale Overheid: publieke waarden and digital commons](https://www.digitaleoverheid.nl/publieke-waarden/)
 
@@ -65,33 +67,33 @@ This is aligned with Dutch policy language around **digitale gemeenschapsgoedere
 
 Digital institutions fail slowly before they fail visibly. Their decisions are dispersed across email, chat, ticket systems, dashboards, individual memory, vendor-specific schemas, and undocumented operational habits. A supplier change, staff departure, model upgrade, or product migration can remove not just functionality but institutional context.
 
-The arrival of capable AI systems does not solve this by itself. A model can reason impressively and still have no durable authority map, no trustworthy memory, no clear boundary between evidence and inference, and no portable record of why an action was taken. Intelligence without institutional state is an excellent improviser with amnesia.
+The arrival of capable AI systems does not solve this by itself. A model can reason well inside a single session while lacking a durable permission and responsibility matrix, verifiable memory, a clear line between evidence and inference, or a portable record of why an action was taken.
 
 GameCult therefore focuses on five public-interest failures:
 
-- **Memory loss:** decisions and operational context do not survive staff, model, or platform changes.
-- **Hidden authority:** interfaces and automation act without making ownership, consent, or revocation legible.
-- **Vendor dependence:** data and workflow become technically exportable but practically unusable elsewhere.
+- **Memory loss:** decisions and operational context disappear across staff, model, or platform changes.
+- **Hidden authority:** interfaces and automation act without making ownership, consent, or revocation inspectable.
+- **Vendor dependence:** data and workflow are technically exportable yet practically unusable elsewhere.
 - **Interface fragmentation:** every application invents its own dashboard and semantics.
-- **Maintenance neglect:** prototypes attract funding; long-term stewardship, documentation, security, and contributor continuity do not.
+- **Maintenance neglect:** prototypes attract funding while long-term stewardship, documentation, security, and contributor continuity do not.
 
-The goal is not sovereign technology in the absolute. It is measurable reduction of dependency: open licences, documented export, typed contracts, reproducible deployment, multiple lowerers, replaceable models, and a credible choice of operator.
+Our goal is measurable reduction of vendor dependency through open licences, documented export, typed contracts, reproducible deployment, multiple target renderers, replaceable models, and a credible choice of operator.
 
 ## Research hypothesis: coherence before intelligence
 
-Current AI development mostly optimises model capability. GameCult asks whether digital organizations become more coherent when they are built from:
+Current AI development mostly optimises raw model capability. GameCult asks whether digital organizations hold together better when built from:
 
 - explicit typed state;
-- separated cognitive and operational responsibilities;
+- separated planning, execution, and verification roles;
 - persistent institutional memory with provenance;
-- inspectable governance and human authority;
-- semantic interfaces independent of a single renderer;
-- reversible commands and durable receipts; and
-- continuous pressure from real applications.
+- inspectable governance under human authority;
+- semantic interfaces independent of any single renderer;
+- reversible commands with signed execution logs (called *receipts* in our codebases); and
+- continuous testing under real production workloads.
 
-The hypothesis is not yet proven. It should be evaluated through continuity across model swaps, recovery after interruption, traceability of decisions, portability between implementations, containment of failure, accessibility, human override, and long-run maintenance cost.
+During our December 2026 provider cutover, switching eight active workspaces from Claude to Gemini meant pointing a new model harness at the existing Huginn state store: open tasks, past operator rulings, repository stewardships, and verification verdicts loaded cleanly on the first session without re-briefing from chat transcripts. That demonstrates internal portability inside our own workshop; external evaluation still needs to test continuity, failure containment, accessibility, human override, and long-run maintenance cost in public-sector settings.
 
-Agents in this model are not wrappers around language models. They are bounded parts of persistent organizations. The model is replaceable. The institution is not.
+Agents in this architecture operate as scoped parts of a persistent organization whose memory and permissions outlive whichever model runs them.
 
 ## Infrastructure in public-service language
 
@@ -99,11 +101,11 @@ Agents in this model are not wrappers around language models. They are bounded p
 | --- | --- | --- |
 | **CultCache** | Typed, versioned persistent documents with explicit schema identity and portable storage | Implemented across several runtimes; external interoperability validation still limited |
 | **CultNet / CultMesh** | Exchange, discovery, authority, and shared semantic state across local or federated systems | Active architecture and implementation; not yet a public standard |
-| **Thing / Thing Script** | One semantic interface description lowered into browser, native, Unity, terminal, overlay, or future clients | Thing 1 is a working multi-runtime family with conformance work; accessibility baseline incomplete; Thing 2.0 is under construction |
-| **Epiphany** | Persistent cognition and work control: maps, evidence, bounded roles, verification, and recovery | Active research harness; external evaluation needed |
-| **Heimdall** | Identity, grants, consent, capability claims, credential custody, and revocation | Implemented service foundation; institutional security review needed |
-| **Bifrost** | Governed work, discussion, decisions, receipts, contribution records, and public crossings | Working alpha foundation; legal and governance model remains proposed |
-| **Personas** | Legible project stewards and public interfaces grounded in persistent project state | Running in selected projects; never substitutes for accountable human governance |
+| **Thing / Thing Script** | One semantic interface description compiled into browser, native, Unity, terminal, or overlay clients | Thing 1 works across multiple runtimes with conformance tests; accessibility baseline incomplete; Thing 2.0 is under construction |
+| **Huginn & Eureka** | Typed institutional memory with atomic signed execution logs (`Huginn`) and a harness-agnostic workflow (`Eureka`) for inspectable agent work under human authority | Running daily across eight agent workspaces; survived a single-day Claude-to-Gemini cutover in Dec 2026; external institutional evaluation needed |
+| **Heimdall** | Identity, grants, consent, capability claims, credential custody, and revocation | Live multi-provider sign-in (Discord, Patreon, Twitch, YouTube, Google) with refresh and revocation; institutional security review needed |
+| **Bifrost** | Governed work, OIDC identity portal, discussion, decisions, signed audit logs, and contribution/store ledgers | Live OIDC and channel-scoped chat invites; EUR-settled store ledger and community governance in active build; legal model remains proposed |
+| **Personas** | Inspectable project stewards and public interfaces grounded in persistent project state | Running in selected projects; never substitutes for accountable human governance |
 
 CultMesh is the canonical semantic substrate inside GameCult. Public partners should not be asked to adopt that vocabulary on faith. A partnership must map the concepts to existing standards, demonstrate export and replacement, and publish the interoperability profile it actually proves.
 
@@ -118,52 +120,54 @@ GameCult proposes the following commitments for the foundation charter and techn
 5. **Human accountability.** Personas may explain, propose, and act within grants. They do not become legal officeholders or unreviewable decision makers.
 6. **Consent and local agency.** Participation, data sharing, and automation require meaningful inspection, refusal, exit, and appeal.
 7. **Interoperability and reuse.** Publicly funded outputs should include documented APIs, schemas, deployment instructions, and reusable knowledge.
-8. **Accessibility and inclusion.** Interface lowering must include accessibility evidence, not merely visual parity.
+8. **Accessibility and inclusion.** Rendering one semantic interface into multiple target clients requires accessibility evidence alongside visual parity.
 9. **Security and provenance.** Vulnerability handling, dependencies, build provenance, retention, incident response, and responsible disclosure become maintained practices.
 10. **Continuity.** The stichting maintains archives, governance records, release policy, succession planning, and a funded maintenance horizon.
 
 These commitments fit the Dutch **Open, tenzij** policy, which encourages government-made or commissioned software to be released for reuse, and the **Pas toe of leg uit** approach to applicable open standards. [Rijksoverheid: Open overheid](https://www.rijksoverheid.nl/themas/overheid-en-democratie/digitale-overheid/open-overheid) · [Forum Standaardisatie: Pas toe of leg uit](https://www.forumstandaardisatie.nl/pas-toe-leg-uit-beleid)
 
-## The project swarm as a pressure laboratory
+## The project portfolio as a stress-test laboratory
 
-Every maintained GameCult project falls within a Persona's domain. The Persona is responsible for knowing the jurisdiction and pointing to evidence; it is not the authority over every repo it represents. The [living project atlas](./Projects/) is the current inventory.
+Every maintained GameCult project falls within a Persona's domain. The Persona tracks the project domain and points to evidence; accountable humans hold legal authority over the repositories. The [living project atlas](./Projects/) holds the complete inventory.
 
-The projects exist to pressure one another:
+Instead of validating infrastructure against toy demos, GameCult tests it across four real workloads:
 
-- **Aetheria** forces semantic state and world infrastructure to confront a real game rather than a tidy demonstration.
-- **Ghostlight and future Story Forge work** test whether characters can preserve goals, memory, relationships, and perspective across long-form narrative pressure.
-- **Aquarium and Fensalir** require cognition and complex state to become observable in a native spatial interface.
-- **Personas and StreamPixels** (and VoidBot, until it retired) test whether persistent agents can participate in actual communities without confusing sociability with authority.
-- **Mimir, AquaSynth, and Weksa** pressure realtime media, sound, language, timing, and embodied interface boundaries.
-- **Bifrost, Heimdall, Odin, Huginn, and the Thing runtimes** pressure governance, identity, inspection, discovery, portability, and operations.
-- **Repixelizer, Brokkr, VibeGeometry, and other utilities** pressure deployment, editor integration, service boundaries, and sustainable delivery.
+- **Playable games (*Rust to Dust* and *Aetheria*):** force typed state, authoritative physics, reliable UDP netcode, and persistent terrain to survive live multiplayer combat.
+- **Narrative and world systems (*Ghostlight* and worldbuilding tools):** test whether characters can preserve goals, memory, and perspective across long-running scenes without drifting.
+- **Realtime audio, media, and rendering (audio synthesis, multi-camera capture, and native visualizers):** stress timing, hardware boundaries, and inspectable state visualization.
+- **Governance, identity, and operations (*Heimdall*, *Bifrost*, *Huginn*, *Idunn* for reproducible server deployment, and *Thing*):** test sign-in, revocation, cross-client rendering, and reproducible server deployment in daily use.
 
-This resembles Blender's use of open movie productions to place production-level demands on the tool. It does not mean GameCult has Blender's maturity, adoption, or governance. It means products are used as integration tests whose outputs can improve the common infrastructure.
+This follows Blender's precedent of using open productions to place production-level demands on shared tools. It does not mean GameCult has Blender's maturity, adoption, or governance; it means real products serve as integration tests whose lessons feed back into the shared infrastructure.
 
-## A neuroinclusive public-interest workplace
+## Human craft, neuro-inclusion, and reciprocity in an AI era
 
-GameCult aims to create good technical and creative jobs for people who are often excluded by conventional workplace design, including neurodivergent workers. This is not a claim that every neurodivergent person needs the same environment, or that diagnosis is a hiring category. It is a commitment to make needs discussable and work adaptable.
+Routine programming and repetitive cognitive jobs are under rapid compression as AI advances, leaving training programmes and labour markets struggling to keep up. GameCult is a deliberate experiment in one humane institutional shape for that transition: a mission-locked foundation backed by an open, inspectable agent core that carries repetitive execution while human creators contribute what machines cannot feel or judge — the human ear for audio and synthesis, the human eye for visuals and presentation, and playtesting, game design, narrative, and creative direction. The organization is designed to support contributors proportionally to sustained creative reciprocity — through wages, commissioned fees, or mission-aligned grants and stipends rather than membership entitlements or profit shares — prioritizing creators who already bring a craft or vision of their own that lacks commercial runway.
 
-The infrastructure and workplace design reinforce each other. Typed state, explicit ownership, durable decision records, and inspectable work queues reduce dependence on unwritten social inference. A neuroinclusive operating model would add:
+That mission naturally includes creating sustainable creative and technical work for people often excluded by conventional office design, including neurodivergent workers. Rather than treating diagnosis as a hiring category or assuming every neurodivergent person needs the same environment, GameCult commits to making individual needs discussable and work adaptable.
 
-- precise role and task descriptions rather than personality-coded vacancies;
-- agendas, context, and decisions available in writing;
+The infrastructure and workplace design reinforce each other. Typed state, explicit ownership, durable decision records, and inspectable work queues reduce dependence on unwritten social inference. Our operating model pairs that foundation with:
+
+- open entry through voluntary playtesting, existing portfolios, and paid work trials leading into an invitation-and-vote community contributor circle (called the *Member Estate* in community terms — strictly advisory and community-facing, with no statutory member control over the stichting's board under Dutch civil law art. 2:285(1) BW);
+- agendas, context, and decisions kept in writing;
 - asynchronous-first contribution with clear response expectations;
 - choice of communication channel where the work permits it;
 - flexible hours, location, and work rhythms;
 - control over sensory and meeting load;
-- work trials or portfolio evidence where appropriate rather than performance theatre;
 - job coaching or workplace support when useful and consented to;
 - stable supervision, explicit feedback, and transparent progression; and
-- pay for real skilled work, not indefinite therapeutic participation.
+- fair pay and proportional reciprocity for skilled craft, rather than indefinite therapeutic participation.
 
 UWV guidance notes that ordinary patterns such as open offices and long meetings can impose heavy costs on neurodivergent workers, and recommends choice, clear information, predictable communication, and flexibility. Dutch municipalities can support workplace adaptations, job coaching, and in relevant cases wage-cost support under existing participation policy. [UWV: neurodivergent talent at work](https://inspiratie.uwv.nl/werkgeverschap/benut-neurodivergent-talent) · [Rijksoverheid: support for employers](https://www.rijksoverheid.nl/themas/werk/werken-met-arbeidsbeperking/stimulering-werkgevers-aannemen-mensen-met-arbeidsbeperking)
 
-For a municipality, this creates three possible forms of public value: local skilled employment, a demonstrator for inclusive work design, and infrastructure whose explicitness and accessibility can improve public services more broadly. The first pilots should measure retention, worker-defined accommodation quality, predictable workload, skill development, and paid contribution - not reduce people to a productivity comparison against a neurotypical baseline.
+For a municipality, this creates three possible forms of public value: a live local experiment in sustainable creative work during AI-driven job displacement, a demonstrator for neuro-inclusive work design, and open infrastructure whose explicitness and accessibility can improve public services more broadly. Pilots should measure retention, worker-defined accommodation quality, predictable workload, skill development, and paid contribution, without reducing people to a productivity comparison against a neurotypical baseline or a coding benchmark against a model.
 
 ## Proposed institutional form
 
-### The stichting protects the road
+### A mission-locked stichting met onderneming
+
+GameCult intends to incorporate as a Dutch **stichting met onderneming**: a foundation operating mission-aligned revenue activities while remaining bound by strict *doelbinding* (purpose lock) and the statutory *uitkeringsverbod* (Dutch Civil Code art. 2:285(3) BW, barring distributions to founders or directors and restricting any distributions to others strictly to idealistic or social purposes). Under Dutch law (art. 2:285(1) BW), a stichting has no statutory members (*geen leden*), so community participation and contributor votes stay structurally distinct from legal board authority.
+
+The foundation starts intentionally with a single founding director (*eenpersoonsbestuur*), because handing legal control over the mission to unproven board members creates governance risk rather than legitimacy. The statutes are drafted for *one or more* directors so the board can expand without a charter rewrite via **co-optation (*coöptatie*)** once trusted, mission-aligned stewards have proved themselves in practice. To satisfy WBTR and banking continuity standards from day one, the statutes include an explicit incapacity and absence clause (*belet- en ontstentenisregeling*, art. 2:291(5) BW) naming a standby *waarnemer* who holds zero voting or operational authority while the founding director is active, alongside written conflict-of-interest logging (art. 2:291(6) BW) and an optional non-voting advisory council.
 
 The proposed stichting would steward:
 
@@ -176,9 +180,9 @@ The proposed stichting would steward:
 - public funding and the reusable outputs it produces; and
 - independent oversight and founder succession appropriate to scale.
 
-### Commercial services provide vehicles and journeys
+### Commercial services around the open foundation
 
-A separately accounted commercial arm or licensed operators could sell:
+Alongside earned revenue inside the stichting's statutory purpose (such as open-source games and digital works), a separately accounted commercial arm or licensed operators could sell:
 
 - managed hosting and SaaS convenience;
 - deployment, integration, migration, and data conversion;
@@ -188,49 +192,49 @@ A separately accounted commercial arm or licensed operators could sell:
 - bespoke development and consulting; and
 - creative production using the infrastructure.
 
-The commercial side may implement and contribute, but it must not privately rewrite the public-access guarantee or become the only practical gateway to the commons. Public funding should fund public goods and reusable knowledge. Paying customers should fund operational guarantees and tailored delivery.
+The commercial side may implement and contribute, while leaving the public-access guarantee intact and avoiding becoming the only practical gateway to the commons. Public funding supports public goods and reusable knowledge; paying customers fund operational guarantees and tailored delivery. Proposed safeguards include arm's-length agreements, transparent licensing and service terms, published related-party decisions, independent oversight appropriate to scale, separation of restricted public funds from private delivery, and a tested exit path from hosted services.
 
-Proposed safeguards include arm's-length agreements, transparent licensing and service terms, published related-party decisions, independent oversight appropriate to scale, separation of restricted public funds from private delivery, and a tested exit path from hosted services.
+### Tax and commercial boundaries
 
-A Dutch stichting may earn income, but profit cannot be its primary purpose and surplus must serve its objective. Commercial activity can also create corporate-income-tax and VAT obligations. No claim of tax exemption or ANBI status is made here. The precise stichting/BV structure, IP custody, conflicts policy, and tax treatment require a Dutch notary, accountant, and tax adviser. [KVK: De stichting](https://www.kvk.nl/starten/de-stichting/) · [Belastingdienst: vennootschapsbelasting](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/)
+A Dutch stichting may earn income, provided profit is never its primary purpose and all surplus serves its statutory objective. Commercial activity can create corporate-income-tax (*vennootschapsbelasting*) and VAT obligations. GameCult makes **no claim of tax-exempt or ANBI status** at formation; the precise stichting/BV split, IP custody, conflicts policy, and tax treatment require review by a Dutch notary, accountant, and tax adviser. [KVK: De stichting](https://www.kvk.nl/starten/de-stichting/) · [Belastingdienst: vennootschapsbelasting](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/vennootschapsbelasting/)
 
 ## Why the Blender precedent is useful
 
-Blender is a Dutch precedent for a structural idea, not borrowed credibility. The Blender Foundation was created to make Blender open source and protect its availability. Open productions then placed hard demands on the software. Over time, donations, grants, corporate support, volunteers, and subscription-supported production activity contributed to a durable ecosystem of users and businesses. [Blender Foundation history](https://www.blender.org/foundation/history/)
+Blender is a Dutch precedent for a structural idea, not borrowed credibility. The Blender Foundation was created to make Blender open source and protect its availability, while open productions placed hard demands on the software. Over time, donations, grants, corporate support, volunteers, and subscription-supported production activity built a durable ecosystem of users and businesses. [Blender Foundation history](https://www.blender.org/foundation/history/)
 
-The lesson for GameCult is bounded:
+The lesson for GameCult is specific:
 
 - a mission-locked foundation can steward a widely usable open asset;
 - commercial and production activity can coexist with that mission;
 - demanding products can pressure-test and improve the commons;
-- public availability can support, rather than prevent, an ecosystem of paid expertise; and
-- long-term maintenance needs organizations, people, reserves, and governance - not licence text alone.
+- public availability can support an ecosystem of paid expertise; and
+- long-term maintenance needs organizations, people, reserves, and governance alongside open-source licence text.
 
-GameCult differs radically in technology, maturity, community scale, and proposed governance. Blender does not prove that GameCult deserves public funding. It makes the intended institutional pattern easier to understand.
+GameCult differs sharply in technology, maturity, community scale, and proposed governance; Blender illustrates the institutional pattern rather than proving GameCult's readiness.
 
-## A bounded public proof programme
+## A scoped public proof programme
 
-The next phase should not ask an institution to adopt the entire swarm. It should establish the stichting and run two or three bounded pilots using non-sensitive or synthetic data unless a stronger governance and security case has been approved.
+The next phase asks no institution to adopt the entire portfolio. It establishes the stichting and runs two or three scoped pilots using non-sensitive or synthetic data unless a stronger governance and security case has been approved.
 
 ### Pilot A: durable institutional memory
 
-Select one public-interest workflow where decisions, evidence, responsibilities, and handovers are fragmented. Model a narrow state vocabulary, import a safe evidence set, expose provenance and authority, then replace the model or interface during the pilot.
+Select one public-interest workflow where decisions, evidence, responsibilities, and handovers are fragmented. Model a narrow state vocabulary, import a safe evidence set, expose provenance and permissions, then replace the model or interface during the pilot.
 
 **Test:** can another operator reconstruct why a decision exists, who may change it, what evidence supports it, and how to export the complete state?
 
 ### Pilot B: one semantic surface, several interfaces
 
-Publish one small public-service surface through Thing and lower it into at least a browser and a compact terminal or native client. Include keyboard operation, screen-reader inspection, command receipts, and a documented third-party implementation route.
+Publish one small public-service workflow through Thing and compile it into at least a browser and a compact terminal or native client, including keyboard operation, screen-reader inspection, signed execution logs, and a documented third-party implementation route.
 
-**Test:** does the interface remain semantically equivalent without making one renderer the owner of truth?
+**Test:** does the interface stay semantically equivalent without making one renderer the owner of truth?
 
-### Pilot C: neuroinclusive open-source work cell
+### Pilot C: neuro-inclusive open-source work cell
 
-Employ a small paid cohort on a named public-good deliverable with explicit roles, written state, flexible communication, consented accommodations, and an external evaluator. Partner with a municipality, UWV-linked expertise, educational body, or specialist employment organization where appropriate.
+Employ a small paid cohort on a named public-good deliverable with explicit roles, written state, flexible communication, consented accommodations, and an external evaluator, partnering with a municipality, UWV-linked expertise, educational body, or specialist employment organization where appropriate.
 
 **Test:** can skilled contributors produce maintained public outputs while reporting sustainable workload, psychological safety, useful accommodations, and genuine progression?
 
-Each pilot should publish its owner, scope, threat model, data boundary, accessibility target, outputs, success and failure criteria, exit plan, maintenance owner, and evaluation report.
+Each pilot publishes its scope, threat model, data boundary, accessibility target, success and failure criteria, exit plan, and evaluation report (aligned with the [Evaluation framework](#evaluation-framework) below).
 
 ## Evaluation framework
 
@@ -239,7 +243,7 @@ Public-interest success should be measured through:
 | Dimension | Example evidence |
 | --- | --- |
 | Continuity | recovery after interruption; state preserved across staff/model/client changes |
-| Inspectability | provenance, decision records, ownership, grants, and receipts are understandable to an independent reviewer |
+| Inspectability | provenance, decision records, ownership, grants, and signed execution logs are understandable to an independent reviewer |
 | Portability | complete documented export; second implementation or operator can reconstruct the service |
 | Interoperability | published schemas and mappings; conformance evidence across at least two runtimes |
 | Human authority | override, refusal, revocation, appeal, and incident responsibility are explicit |
@@ -263,7 +267,7 @@ Where AI affects people or public decisions, a pilot must determine whether an I
 
 ### Phase 2 - institutional pilots
 
-- select two or three bounded partners and named pilot owners;
+- select two or three scoped pilot partners and named pilot owners;
 - agree data boundaries, evaluation, procurement/funding route, and exit plan;
 - implement only the shared infrastructure required by those pilots;
 - publish reusable schemas, mappings, deployment evidence, and lessons.
@@ -279,26 +283,26 @@ Where AI affects people or public decisions, a pilot must determine whether an I
 
 | Risk | Present condition | Proposed control |
 | --- | --- | --- |
-| Founder concentration | Architecture, context, and direction remain highly founder-dependent | independent board capacity, documented succession, external maintainers, and authority maps |
-| Scope sprawl | The swarm covers agents, games, media, governance, language, and infrastructure | fund bounded common components through named pilots; archive or demote work that lacks an owner |
+| Founder concentration | Architecture, context, and direction remain highly founder-dependent | statutory growth via coöptatie, WBTR incapacity clause, documented succession, external maintainers, and permission matrices |
+| Scope sprawl | The portfolio covers agents, games, media, governance, language, and infrastructure | fund scoped common components through named pilots; archive or demote work that lacks an owner |
 | Unproven public adoption | Public repositories and demos do not prove institutional demand | discovery workshops, pilot owners, external evaluation, and published failure criteria |
 | Security and privacy | No blanket public-sector assurance exists | data-minimised pilots, threat models, SBOM/dependency practice, disclosure process, and independent review |
-| AI overreach | Persona language can imply more authority or autonomy than is appropriate | human legal accountability, explicit grants, receipts, revocation, and no automated high-impact decisions without assessment |
+| AI overreach | Persona language can imply more authority or autonomy than is appropriate | human legal accountability, explicit grants, signed execution logs, revocation, and no automated high-impact decisions without assessment |
 | Commercial capture | Hosted convenience could become the only viable route | practical fork test, open deployment, transparent stichting/operator agreements, and choice of operator |
 | Accessibility debt | Multiple renderers can multiply inconsistency | semantic conformance plus accessibility evidence as release criteria |
 | Employment paternalism | Inclusion can become low-paid showcase work or diagnosis-based sorting | normal employment rights, worker voice, skilled roles, fair pay, consented support, and independent evaluation |
-| Brand confusion | The name and cultural language can distract institutional readers | plain public-value documentation; cultural origin remains visible but never substitutes for governance or evidence |
+| Brand confusion | The name and cultural language can distract institutional readers | plain public-value documentation; cultural origin remains visible while governance and evidence stand on their own |
 
 ## Institutional fit in the Netherlands
 
-GameCult should seek dialogue, not imply endorsement, with organizations whose public roles intersect the proposal:
+GameCult seeks dialogue with organizations whose public roles intersect this proposal (no endorsement is implied):
 
 - **BZK digital-government and public-values teams / public-sector OSPO community:** digital commons, open source, public values, governance, and reuse.
 - **Municipalities, VNG Realisatie, and Common Ground networks:** federated public services, local authority, open interfaces, inclusive employment, and practical pilots.
 - **Developer Overheid, Geonovum, Forum Standaardisatie, ICTU, Logius, and Kadaster expertise:** public code, standards, APIs, interoperability, and implementation discipline.
 - **Universities, universities of applied sciences, SURF, and applied research groups:** independent evaluation of persistent cognition, human oversight, semantic interoperability, accessibility, and work design.
 - **NLnet Foundation, SIDN Fonds, Digital Europe, and Digital Commons EDIC routes:** public-good development and maintenance where the outputs and programme criteria genuinely fit.
-- **Cultural, game, and immersive-experience institutions:** demanding public demonstrators that can improve the shared infrastructure while producing work people actually want to encounter.
+- **Cultural, game, and immersive-experience institutions:** demanding public demonstrators that improve shared infrastructure while producing work people want to play or use.
 
 The Netherlands participates in the Digital Commons EDIC, whose purpose includes development, maintenance, and expansion of digital commons. Dutch digital-government policy also explicitly treats digital commons as a way to protect public values and reduce dependence on suppliers that do not. [Digitale Overheid: European cooperation on digital commons](https://www.digitaleoverheid.nl/nieuws/europese-samenwerking-voor-digitale-gemeenschapsgoederen/) · [European Commission: EU Open Source Strategy](https://digital-strategy.ec.europa.eu/en/policies/open-source-strategy)
 
@@ -307,34 +311,32 @@ The Netherlands participates in the Digital Commons EDIC, whose purpose includes
 GameCult is seeking one or more of the following:
 
 1. **A 60-90 minute exploratory meeting** with a Dutch public-interest digital infrastructure, municipal innovation, inclusive employment, or open-source programme owner.
-2. **A discovery partner** to identify one workflow where memory, authority, auditability, portability, or interface fragmentation is a real public constraint.
-3. **A pilot host** for a bounded, reversible demonstrator with non-sensitive or synthetic data, explicit failure criteria, and an exit plan.
-4. **A research and evaluation partner** to test coherence across model swaps, long-running state, human oversight, accessibility, and governance.
+2. **A discovery partner** to identify one workflow where memory, permissions, auditability, portability, or interface fragmentation is a real public constraint.
+3. **A pilot host** for a scoped, reversible demonstrator with non-sensitive or synthetic data, explicit failure criteria, and an exit plan.
+4. **A research and evaluation partner** to test continuity across model swaps, long-running state, human oversight, accessibility, and governance.
 5. **A commons or standards partner** to co-develop and openly publish one schema, interoperability profile, or semantic interface.
 6. **An institutional formation partner** to advise on stichting governance, public-benefit safeguards, inclusive-employment practice, and commercial separation.
-7. **A funding-route conversation** tied to a named public-good deliverable and maintenance plan, not a blanket subsidy request for the entire swarm.
+7. **A funding-route conversation** tied to a named public-good deliverable and maintenance plan, rather than a blanket subsidy request.
 
 ## Evidence and limits
 
-The public evidence includes active source repositories, architecture documentation, working service foundations, typed-state implementations in several languages, interface lowerers, live deployments, project Personas, visual demonstrations, tests, and an actively maintained [swarm inventory](./Projects/). This demonstrates serious engineering activity. It does not yet demonstrate public-sector fitness, external governance, multi-operator adoption, procurement readiness, long-term finance, or inclusive-employment outcomes.
-
-Those gaps are not footnotes to hide. They are the proposed work.
+Public evidence today includes active source repositories, architecture documentation, working auth and chat services, multi-language typed-state libraries, interface renderers, live games, tests, and an actively maintained [project inventory](./Projects/). Together they show serious engineering activity and internal portability; they do not yet demonstrate public-sector fitness, external governance, multi-operator adoption, procurement readiness, long-term finance, or inclusive-employment outcomes.
 
 ## Glossary
 
 **Digital common / digitaal gemeenschapsgoed** - a digital resource governed and maintained for shared public use rather than controlled solely as a proprietary product.
 
-**Persistent typed state** - durable information with explicit structure, version, identity, and ownership rather than loose transcript or application-specific residue.
+**Persistent typed state** - durable information with explicit structure, version, identity, and ownership stored outside loose chat transcripts or vendor-locked apps.
+
+**Huginn** - GameCult's open-source typed memory store, keeping decisions, project state, and signed execution logs outside any single AI vendor.
+
+**Mind** - a persistent AI agent workspace backed by Huginn memory and scoped to a specific set of GameCult repositories under human operator oversight.
 
 **Semantic surface** - an interface described by meaning, state, and available actions, which different clients can render without becoming the owner of the underlying truth.
 
-**Verse** - GameCult's term for a bounded domain of typed state, rules, participants, and authority within CultMesh.
+**Persona** - an inspectable public interface for a project or domain, grounded in state and evidence. A Persona is never a legal person or autonomous officeholder.
 
-**Persona** - a persistent, legible public interface for a project or domain, grounded in state and evidence. A Persona is not a legal person or autonomous governor.
-
-**Pressure vessel** - a product, game, story, or service deliberately used to expose weak assumptions in shared infrastructure.
-
-**Stichting** - a Dutch legal person formed to pursue a stated purpose. The proposed GameCult stichting would steward public access and governance; its exact structure remains subject to professional advice.
+**Stichting** - a Dutch legal person with no statutory members (*geen leden*), formed to pursue a stated purpose under art. 2:285 BW. The proposed GameCult stichting would steward public access and governance; its exact structure remains subject to professional advice.
 
 ---
 

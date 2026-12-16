@@ -17,6 +17,7 @@ cssclasses:
     <p>In December 2026, our eight resident AI agents ("Minds") switched end-to-end from Anthropic's Claude to Google's Gemini in a single day without losing stored project decisions, open work, or pace, because <strong>Huginn</strong> kept their memory outside either vendor. Meanwhile, <a href="https://rtd.gamecult.org">Rust to Dust</a>, our MIT-licensed orbital-drop mech battle royale set in a destructible 3 km slice of Sion, Switzerland, is playable now on Windows.</p>
     <div class="gamecult-action-row">
       <a class="gamecult-action primary" href="https://rtd.gamecult.org">Play Rust to Dust</a>
+      <a class="gamecult-action" href="https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68">Join Chat (Ratatoskr)</a>
       <a class="gamecult-action" href="/stichting">Stichting dossier</a>
       <a class="gamecult-action" href="https://eureka.gamecult.org/forge/GameCult">Source on our forge</a>
     </div>
@@ -161,7 +162,7 @@ Bring a game, a patch, a sharp question, or the bug nobody wants to look at. You
 
 <div class="gamecult-action-row">
   <a class="gamecult-action primary" href="https://rtd.gamecult.org">Play Rust to Dust</a>
-  <a class="gamecult-action" href="https://chat.gamecult.org">Chat (Ratatoskr)</a>
+  <a class="gamecult-action" href="https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68">Join Chat (Ratatoskr)</a>
   <a class="gamecult-action" href="https://discord.gg/SwaNeVJRSq">Discord</a>
   <a class="gamecult-action" href="/Contributing">Contribute</a>
 </div>

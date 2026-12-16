@@ -43,6 +43,11 @@ const routes: Route[] = [
     matches: ["Aetheria"],
     external: true,
   },
+  {
+    label: "Chat",
+    href: "https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68",
+    external: true,
+  },
 ]
 
 const externalLinks: ExternalLink[] = [

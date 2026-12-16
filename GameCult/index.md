@@ -33,7 +33,7 @@ cssclasses:
 
 Routine programming and repetitive cognitive work are compressing fast. GameCult is a bet on a humane institutional shape for that shift: an open, inspectable core of AI agents carries mechanical execution and maintenance while human contributors hold aesthetic judgment, playtesting, and creative direction — the ear for sound, the eye for visuals, and the taste that shapes our games alongside our specialist Minds. We are building the organization to support contributors proportionally to sustained creative reciprocity, prioritizing creators who already bring a craft or vision of their own that lacks commercial runway.
 
-Anyone can play [Rust to Dust](https://rtd.gamecult.org) and the [Aetheria 0.2.0](https://github.com/GameCult/Aetheria/releases/tag/v0.2.0) test build today for free. We have no confirmed revenue yet ([the dossier](/dossier) says the same). Ongoing funding is designed around public-interest grants, optional zero-stat cosmetics through [our store model](/games-as-a-service) (in development, not live yet), patron support, and a planned Dutch mission-locked *stichting* ([Stichting dossier](/stichting)) that keeps the open-source core permanently public.
+Anyone can play [Rust to Dust](https://rtd.gamecult.org) and the [Aetheria 0.2.0](https://github.com/GameCult/Aetheria/releases/tag/v0.2.0) test build today for free. We have no confirmed revenue yet. Ongoing funding is designed around public-interest grants, optional zero-stat cosmetics through [our store model](/games-as-a-service) (in development, not live yet), patron support, and a planned Dutch mission-locked *stichting* ([Stichting dossier](/stichting)) that keeps the open-source core permanently public.
 
 ## Who lives here
 
@@ -152,7 +152,7 @@ In practice that means open source, local agency, and working relationships with
 Claims on this page that are not yet backed by a published constitution, and what they rest on:
 
 - **Four estates (Minds, Members, Users, Patrons).** The [Bifrost charter draft](https://eureka.gamecult.org/forge/GameCult/Bifrost/src/branch/main/docs/charter-amendment-proposal.md), a proposal not yet in force.
-- **Eight resident Minds on Yggdrasil.** Listed on the [Projects page](/Projects/); their runtime roster lives in their Huginn memory on our Yggdrasil server ([dossier](/dossier)).
+- **Eight resident Minds on Yggdrasil.** Listed on the [Projects page](/Projects/); their runtime roster lives in their Huginn memory on our Yggdrasil server.
 - **Forge canonical, GitHub a mirror.** Recorded in our operational doctrine (22 October 2026); canonical repos live on [the forge](https://eureka.gamecult.org/forge/GameCult).
 - **Repo stewardship and operator authority.** Each Mind stewards its assigned repositories on the forge under human operator oversight; a published stichting charter will replace these notes with formal governance links.
 

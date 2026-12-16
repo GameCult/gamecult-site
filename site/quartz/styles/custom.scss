@@ -853,7 +853,7 @@ article > h6 {
 
 /* Running prose keeps a readable line wherever it sits: tables, media, code, math and the page's own blocks take the
    column's width, but the paragraphs, captions and definitions inside them do not. */
-article :is(p, figcaption, dd, .integrated-dossier-note, .integrated-dossier-lead),
+article :is(p, figcaption, dd),
 article > :is(ul, ol, blockquote, dl):not(.gamecult-entries) {
   max-width: var(--gamecult-measure);
 }
@@ -1413,8 +1413,7 @@ article.integrated-dossier-page {
   border-bottom: 1px solid var(--gamecult-rule);
 }
 
-.integrated-dossier-kicker,
-.integrated-dossier-source {
+.integrated-dossier-kicker {
   margin: 0;
   color: rgba(183, 199, 217, 0.78);
   font-size: 0.78rem;
@@ -1432,7 +1431,7 @@ article.integrated-dossier-page {
   line-height: 0.98;
 }
 
-.integrated-dossier-hero > p:not(.integrated-dossier-kicker, .integrated-dossier-source) {
+.integrated-dossier-hero > p:not(.integrated-dossier-kicker) {
   max-width: 54rem;
   color: #dbe9f7;
   font-size: clamp(1rem, 1.5vw, 1.18rem);
@@ -1450,8 +1449,7 @@ article.integrated-dossier-page {
   border-top: 1px solid var(--gamecult-rule);
 }
 
-.integrated-dossier-hero dt,
-.integrated-dossier-glossary dt {
+.integrated-dossier-hero dt {
   color: var(--integrated-orange);
   font-family: "Montserrat", var(--headerFont), sans-serif;
   font-size: 0.78rem;
@@ -1460,70 +1458,8 @@ article.integrated-dossier-page {
   text-transform: uppercase;
 }
 
-.integrated-dossier-hero dd,
-.integrated-dossier-glossary dd {
+.integrated-dossier-hero dd {
   margin: 0.25rem 0 0;
-}
-
-.integrated-dossier-note {
-  margin: 1.2rem 0;
-  padding: 0.1rem 0 0.1rem 1rem;
-  border-left: 2px solid var(--integrated-blue);
-}
-
-.integrated-dossier-note strong {
-  color: var(--integrated-blue);
-}
-
-.integrated-dossier-lead {
-  border-left-color: var(--integrated-orange);
-}
-
-.integrated-dossier-table {
-  display: block;
-  width: 100%;
-  margin: 1.3rem 0;
-  overflow-x: auto;
-  border-collapse: collapse;
-}
-
-.integrated-dossier-table tbody {
-  display: table;
-  width: 100%;
-  min-width: 42rem;
-  border-collapse: collapse;
-}
-
-.integrated-dossier-table th,
-.integrated-dossier-table td {
-  padding: 0.72rem 0.78rem;
-  border-bottom: 1px solid var(--gamecult-rule);
-  vertical-align: top;
-  text-align: left;
-}
-
-.integrated-dossier-table th {
-  color: var(--integrated-blue);
-  font-family: "Montserrat", var(--headerFont), sans-serif;
-  font-weight: 300;
-}
-
-.integrated-dossier-table tr:last-child th,
-.integrated-dossier-table tr:last-child td {
-  border-bottom: 0;
-}
-
-.integrated-dossier-glossary {
-  padding: 0;
-}
-
-.integrated-dossier-glossary dt {
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--gamecult-rule);
-}
-
-.integrated-dossier-glossary dd + dt {
-  margin-top: 0.6rem;
 }
 
 .swarm-kicker {

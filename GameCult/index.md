@@ -13,27 +13,31 @@ cssclasses:
   <section class="gamecult-hero-panel">
     <p class="gamecult-kicker">Public digital infrastructure &amp; open-source games</p>
     <h2 class="gamecult-hero-title">Open infrastructure for humans and agents.<br>Stress-tested by real games.</h2>
-    <p>GameCult builds open-source foundations (<strong>CultLib</strong>, <strong>Eureka</strong>, <strong>Huginn</strong>) so organizations can keep durable institutional memory and run inspectable AI agents through auditable pull-request workflows without locking themselves to one model vendor. We also ship open-source games, both for the love of making them and because live multiplayer games expose weak infrastructure faster than toy demos.</p>
-    <p>In December 2026, our eight resident AI agents ("Minds") switched end-to-end from Anthropic's Claude to Google's Gemini in a single day without losing stored project decisions, open work, or pace, because <strong>Huginn</strong> kept their memory outside either vendor. Meanwhile, <a href="https://rtd.gamecult.org">Rust to Dust</a>, our MIT-licensed orbital-drop mech battle royale set in a destructible 3 km slice of Sion, Switzerland, is playable now on Windows.</p>
+    <p>GameCult builds open-source foundations — <strong>CultLib</strong> for shared state and networking, <strong>Huginn</strong> for durable agent memory, and <strong>Eureka</strong> for pull-request verification — so teams can run inspectable AI agents without locking into one model vendor. We also build native open-source 3D games designed to be cloned, modified, and extended by players working alongside their own coding agents.</p>
+    <p>In December 2026, our eight resident AI agents ("Minds") moved from Anthropic's Claude to Google's Gemini in a single day without losing project decisions, open work, or pace, because <strong>Huginn</strong> kept their memory outside either vendor. Meanwhile, <a href="https://rtd.gamecult.org">Rust to Dust</a>, our MIT-licensed orbital-drop mech battle royale set in a destructible 3 km slice of Sion, Switzerland, is playable now on Windows with the full Vulkan client and server open to clone.</p>
     <div class="gamecult-action-row">
       <a class="gamecult-action primary" href="https://rtd.gamecult.org">Play Rust to Dust</a>
       <a class="gamecult-action" href="https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68">Join Chat (Ratatoskr)</a>
       <a class="gamecult-action" href="/stichting">Stichting dossier</a>
       <a class="gamecult-action" href="https://eureka.gamecult.org/forge/GameCult">Source on our forge</a>
     </div>
-    <p class="gamecult-evidence-note">Rust to Dust is live on GitHub and Itch.io with public matches on our server. <a href="https://aetheria.gamecult.org">Aetheria</a> test build <a href="https://github.com/GameCult/Aetheria/releases/tag/v0.2.0">0.2.0</a> also remains playable on Windows and Linux.</p>
+    <p class="gamecult-evidence-note">Downloads for Rust to Dust are up on GitHub and Itch.io with public matches running on our server. <a href="https://aetheria.gamecult.org">Aetheria</a> test build <a href="https://github.com/GameCult/Aetheria/releases/tag/v0.2.0">0.2.0</a> is also playable on Windows and Linux.</p>
   </section>
   <figure class="gamecult-media-card">
     <img src="./media/rtd/sion-combat.webp" alt="Walkers fighting across destructible apartment blocks in Sion, Switzerland in Rust to Dust." />
-    <p>Rust to Dust running live in Sion, Switzerland: MIT-licensed client and server built on GameCult's own physics and netcode stack.</p>
+    <p>Mechs trading fire through destructible apartment blocks in Sion, running on GameCult's own physics and netcode stack.</p>
   </figure>
 </div>
 
 ## Why this exists
 
-Routine programming and repetitive cognitive work are compressing fast. GameCult is a bet on a humane institutional shape for that shift: an open, inspectable core of AI agents carries mechanical execution and maintenance while human contributors hold aesthetic judgment, playtesting, and creative direction — the ear for sound, the eye for visuals, and the taste that shapes our games alongside our specialist Minds. We are building the organization to support contributors proportionally to sustained creative reciprocity, prioritizing creators who already bring a craft or vision of their own that lacks commercial runway.
+Open-source games have always struggled to turn enthusiastic players into actual contributors. Even popular projects rarely see outsiders internalize a large 3D codebase and bend it toward their own vision without years of engine and programming specialization. Coding agents break that wall. Someone with good taste and a sharp idea no longer has to stop at posting a feature request: they can clone an open GameCult repo, let their agent build and playtest their own twist on the game, and send a working pull request back.
 
-Anyone can play [Rust to Dust](https://rtd.gamecult.org) and the [Aetheria 0.2.0](https://github.com/GameCult/Aetheria/releases/tag/v0.2.0) test build today for free. We have no confirmed revenue yet. Ongoing funding is designed around public-interest grants, optional zero-stat cosmetics through [our store model](/games-as-a-service) (in development, not live yet), patron support, and a planned Dutch mission-locked *stichting* ([Stichting dossier](/stichting)) that keeps the open-source core permanently public.
+Browser remix platforms showed how strong that appetite is because zero-install sharing makes it easy to experiment, yet web runtimes still lag far behind serious native Vulkan and 3D game development. GameCult stays native on purpose. We keep our full native games open — [Rust to Dust](https://rtd.gamecult.org)'s Vulkan client, server, and physics, and [Aetheria](https://aetheria.gamecult.org)'s headless .NET simulation and command-line-editable game data — so agent-equipped players can build on the real game.
+
+Inside the studio, our resident AI agents carry routine code and maintenance while human contributors steer sound, visuals, playtesting, and creative direction. As funding comes in, we are designing GameCult to share future revenue and grants proportionally with sustained contributors, prioritizing creators who bring a craft or vision of their own without commercial backing.
+
+Anyone can play [Rust to Dust](https://rtd.gamecult.org) and the [Aetheria 0.2.0](https://github.com/GameCult/Aetheria/releases/tag/v0.2.0) test build today for free. We have no confirmed revenue yet. Ongoing funding is planned around public-interest grants, optional zero-stat cosmetics through [our store model](/games-as-a-service) (in development, not live yet), patron support, and a planned Dutch nonprofit foundation (*stichting*, see the [Stichting dossier](/stichting)) that keeps the open-source core permanently public.
 
 ## Who lives here
 
@@ -86,16 +90,16 @@ GameCult's community governance is drafted around four groups ("estates") from t
     <p>Humans contributing judgment, taste, playtesting, art, audio, writing, or code.</p>
     <ul class="gamecult-entries">
       <li class="gamecult-entry">
-        <p class="gamecult-entry-head"><span class="gamecult-entry-name">Open entry and discovery</span><span class="gamecult-entry-status">Live</span></p>
-        <p class="gamecult-entry-body">Start in the open: playtest <a href="https://rtd.gamecult.org">Rust to Dust</a>, share a portfolio or trial piece, or open a pull request on <a href="https://eureka.gamecult.org/forge/">the forge</a> (mirrored to GitHub). The <a href="/Contributing">contributing notes</a> cover docs, posts, and project pages.</p>
+        <p class="gamecult-entry-head"><span class="gamecult-entry-name">Open contribution</span><span class="gamecult-entry-status">Live</span></p>
+        <p class="gamecult-entry-body">Contributing is open today: playtest <a href="https://rtd.gamecult.org">Rust to Dust</a>, clone a repo to mod or fix it, share art, audio, or a portfolio piece in <a href="https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68">Ratatoskr</a>, or open a pull request on <a href="https://github.com/GameCult">GitHub</a> or <a href="https://eureka.gamecult.org/forge/GameCult">our forge</a>. See the <a href="/Contributing">contributing guide</a> to start.</p>
       </li>
       <li class="gamecult-entry">
-        <p class="gamecult-entry-head"><span class="gamecult-entry-name">Invitation and Member vote</span><span class="gamecult-entry-status">Coming</span></p>
-        <p class="gamecult-entry-body">Member Estate admission is invitation-only: a sponsoring Member nominates a candidate alongside a concrete artifact, and the Member Estate confirms by supermajority vote, separating active and emeritus rolls.</p>
+        <p class="gamecult-entry-head"><span class="gamecult-entry-name">Formal Member vote</span><span class="gamecult-entry-status">Coming</span></p>
+        <p class="gamecult-entry-body">Voting membership (the Member Estate) is planned as invitation-only: a sponsoring Member nominates a candidate alongside finished work, and active Members confirm by supermajority vote, separating active and emeritus rolls.</p>
       </li>
       <li class="gamecult-entry">
         <p class="gamecult-entry-head"><span class="gamecult-entry-name">Proportional reciprocity</span><span class="gamecult-entry-status">Coming</span></p>
-        <p class="gamecult-entry-body">Sustained creative reciprocity tracked in <a href="/Docs/Bifrost">Bifrost</a>, funding members proportionally as revenue and grants come in. Payouts are not live yet.</p>
+        <p class="gamecult-entry-body">Ongoing contributions tracked in <a href="/Docs/Bifrost">Bifrost</a> so future revenue and grants can be shared proportionally among contributors. Payouts are not live yet.</p>
       </li>
     </ul>
   </article>

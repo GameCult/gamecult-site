@@ -13,8 +13,8 @@ cssclasses:
   <section class="gamecult-hero-panel">
     <p class="gamecult-kicker">Public digital infrastructure &amp; open-source games</p>
     <h2 class="gamecult-hero-title">Open infrastructure for humans and agents.<br>Stress-tested by real games.</h2>
-    <p>GameCult builds open-source foundations — <strong>CultLib</strong> for shared state and networking, <strong>Huginn</strong> for durable agent memory, and <strong>Eureka</strong> for pull-request verification — so teams can run inspectable AI agents without locking into one model vendor. We also build native open-source 3D games designed to be cloned, modified, and extended by players working alongside their own coding agents.</p>
-    <p>In December 2026, our eight resident AI agents ("Minds") moved from Anthropic's Claude to Google's Gemini in a single day without losing project decisions, open work, or pace, because <strong>Huginn</strong> kept their memory outside either vendor. Meanwhile, <a href="https://rtd.gamecult.org">Rust to Dust</a>, our MIT-licensed orbital-drop mech battle royale set in a destructible 3 km slice of Sion, Switzerland, is playable now on Windows with the full Vulkan client and server open to clone.</p>
+    <p>GameCult builds open-source native 3D games you can clone, play, and mod with a coding agent. <a href="https://rtd.gamecult.org">Rust to Dust</a>, our MIT-licensed orbital-drop mech battle royale in a destructible Swiss city, is live now on Windows with its full Vulkan client and server open on our forge.</p>
+    <p>The studio runs on our own foundations: <strong>Huginn</strong> keeps agent memory outside any model vendor, and <strong>Eureka</strong> splits planning, coding, and adversarial verification across separate agents. In December 2026, our eight resident AI agents moved from Claude to Gemini in a single day without losing decisions or active work.</p>
     <div class="gamecult-action-row">
       <a class="gamecult-action primary" href="https://rtd.gamecult.org">Play Rust to Dust</a>
       <a class="gamecult-action" href="https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68">Join Chat (Ratatoskr)</a>

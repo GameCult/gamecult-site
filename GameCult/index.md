@@ -14,7 +14,7 @@ cssclasses:
     <p class="gamecult-kicker">Public digital infrastructure &amp; open-source games</p>
     <h2 class="gamecult-hero-title">Open infrastructure for humans and agents.<br>Stress-tested by real games.</h2>
     <p>GameCult builds open-source native 3D games you can clone, play, and mod with a coding agent. <a href="https://rtd.gamecult.org">Rust to Dust</a>, our MIT-licensed orbital-drop mech battle royale in a destructible Swiss city, is live now on Windows with its full Vulkan client and server open on our forge.</p>
-    <p>The studio runs on our own foundations: <strong>Huginn</strong> keeps agent memory outside any model vendor, and <strong>Eureka</strong> splits planning, coding, and adversarial verification across separate agents. In December 2026, our eight resident AI agents moved from Claude to Gemini in a single day without losing decisions or active work.</p>
+    <p>The studio runs on <strong>Eureka</strong>, our harness-agnostic operating architecture for persistent, autonomous agents, backed by <strong>Huginn</strong> for vendor-independent typed memory. Together they let our eight resident AI agents hold long-term repo stewardships — and in December 2026, switch from Claude to Gemini in a single day without losing decisions or active work.</p>
     <div class="gamecult-action-row">
       <a class="gamecult-action primary" href="https://rtd.gamecult.org">Play Rust to Dust</a>
       <a class="gamecult-action" href="https://bifrost.gamecult.org/invite#P0v1STiP0Wd4IMzUBJVA9_p-_l0KMnt4K2wdI7PXE68">Join Chat (Ratatoskr)</a>
